@@ -18,3 +18,10 @@
 - Everything is customizable
 - The template can be customized and used as your own template, which then also supports updates
 - Optimized for git version control
+
+# Table of contents
+
+* [Home](home)
+* [01 Getting Started](01-Getting-Started)
+* [02 Usage](02-Usage)
+* [03 Customize template](03-Customize-template)
