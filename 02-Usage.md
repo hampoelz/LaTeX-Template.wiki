@@ -35,14 +35,15 @@ diff -u .vscode/settings.json
 **Document Language:** In the file `styles/main.sty`, change the configuration `\usepackage[english]{babel}` to your language:
 ```diff
 diff -u styles/main.sty
-@@ -25,6 +25,6 @@
-  25 % ========================================
-  26 %              Configurations             
-  27 % ========================================
-  28 
-- 29 \usepackage[english]{babel}
-+ 29 \usepackage[german]{babel}
-  30 
+@@ -26,7 +26,7 @@
+  26 % ========================================
+  27 %              Configurations             
+  28 % ========================================
+  29 
+  30 % --------------- language ---------------
+- 31 \usepackage[english]{babel}
++ 31 \usepackage[german]{babel}
+  32 
 ```
 <br />
 
