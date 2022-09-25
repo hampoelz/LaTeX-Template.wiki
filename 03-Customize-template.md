@@ -89,9 +89,9 @@ curl -s https://raw.githubusercontent.com/hampoelz/LaTeX-Template/main/scripts/u
 
 ## Usage
 
-In short, you can use the same [Getting Started Tutorial](#getting-started) for your custom template, you just need to replace `hampoelz/LaTeX-Template` with `<username>/<repo_name>` again in the commands.
+In short, you can use the same [Getting Started Tutorial](01-Getting-Started#getting-started) for your custom template, you just need to replace `hampoelz/LaTeX-Template` with `<username>/<repo_name>` again in the commands.
 
-As an example at the [Automatic Setup (Windows)](#automatic-setup-windows) tutorial:
+As an example at the [Automatic Setup (Windows)](01-Getting-Started#automatic-setup-windows) tutorial:
 
 ```diff
 - cmd /c curl -s https://raw.githubusercontent.com/hampoelz/LaTeX-Template/main/scripts/install.bat -o "LaTeXDocument.bat" && ".\LaTeXDocument.bat"
