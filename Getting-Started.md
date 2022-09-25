@@ -1,12 +1,10 @@
-# Getting Started
-
 **Supported Operating Systems:**
 - [x] [Windows](#windows)
 - [x] [Linux](#linux)
 
-## Windows
+# Windows
 
-### Automatic Setup (Windows)
+## Automatic Setup (Windows)
 
 This project comes with script that will install and configure all the necessary software on first run and set up your document based on this template.
 
@@ -23,7 +21,7 @@ cmd /c curl -s https://raw.githubusercontent.com/hampoelz/LaTeX-Template/main/sc
 >
 > Rename the document by replacing `LaTeXDocument` in the command with the name you want.
 
-### Manual Setup (Windows)
+## Manual Setup (Windows)
 
 **Required software**:
 
@@ -48,9 +46,9 @@ Open the folder with vscode and you can start writing.
 
 _More information about the folder structure can be found below._
 
-## Linux
+# Linux
 
-### Manual Setup (Linux)
+## Manual Setup (Linux)
 
 **required software**:
 
