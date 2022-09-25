@@ -1,4 +1,4 @@
-# LaTeX Template
+# General
 
 ➡ Preconfigured LaTeX document
 
@@ -6,7 +6,7 @@
 
 > ⚠ WIP - Work in Progress ⚠
 
-**Features**
+# Features
 - One-click environment setup on Windows
 - Preconfigured vscode to work with LaTeX
 - Automatic build and release of the document on Github _(if github is used)_
