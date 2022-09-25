@@ -1,0 +1,106 @@
+# Getting Started
+
+**Supported Operating Systems:**
+- [x] [Windows](#windows)
+- [x] [Linux](#linux)
+
+## Windows
+
+### Automatic Setup (Windows)
+
+This project comes with script that will install and configure all the necessary software on first run and set up your document based on this template.
+
+The script can be run multiple times to set up multiple documents.
+
+1. Navigate to the folder where you want to create a new document.
+3. Copy and paste the following command into the File Explorer address bar or into a console and press Enter:
+
+```ps
+cmd /c curl -s https://raw.githubusercontent.com/hampoelz/LaTeX-Template/main/scripts/install.bat -o LaTeXDocument.bat && .\LaTeXDocument.bat
+```
+
+> ℹ️ Note
+>
+> Rename the document by replacing `LaTeXDocument` in the command with the name you want.
+
+### Manual Setup (Windows)
+
+**Required software**:
+
+- [git](https://gitforwindows.org/)
+- [vs-code](https://code.visualstudio.com/)
+- [perl](https://www.perl.org/) _([strawberry-perl](https://strawberryperl.com/) for example)_
+- a TeX distribution _([miktex](https://miktex.org/) or [texlive](https://www.tug.org/texlive/) for example)_
+- [latexmk](https://ctan.org/pkg/latexmk/)
+- [luatex](https://ctan.org/pkg/luatex)
+
+After everything is installed, set up your document based on this template:
+
+1. The first thing you need to do is create a new folder where the document will come
+2. Initialized a new Git repository in this folder using the `git init` command
+3. Run the following command:
+
+```ps
+curl -s https://raw.githubusercontent.com/hampoelz/LaTeX-Template/main/scripts/update.bat -o ..\update.bat && ..\update.bat && del ..\update.bat
+```
+
+Open the folder with vscode and you can start writing.
+
+_More information about the folder structure can be found below._
+
+## Linux
+
+### Manual Setup (Linux)
+
+**required software**:
+
+- [git](https://gitforwindows.org/)
+- [vs-code](https://code.visualstudio.com/)
+- [perl](https://www.perl.org/)
+- [texlive-full](https://www.tug.org/texlive/)
+- [jq](https://stedolan.github.io/jq/) (only required on devices with ARM architecture)
+
+If you're using a Debian-based distribution, use these commands to install everything:
+
+> ⚠️ Warning
+>
+> The `texlive-full` package takes up around 6GB of disk space, you can save around 3GB by installing texlive without docs, lang packs and cjk packs. Below you will find a tutorial.
+
+```bash
+# Install git, perl and jq
+sudo apt install git perl jq
+
+# Install vs-code
+# credits: https://code.visualstudio.com/docs/setup/linux
+sudo apt install wget gpg
+wget -qO- https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor > packages.microsoft.gpg
+sudo install -D -o root -g root -m 644 packages.microsoft.gpg /etc/apt/keyrings/packages.microsoft.gpg
+sudo sh -c 'echo "deb [arch=amd64,arm64,armhf signed-by=/etc/apt/keyrings/packages.microsoft.gpg] https://packages.microsoft.com/repos/code stable main" > /etc/apt/sources.list.d/vscode.list'
+rm -f packages.microsoft.gpg
+
+sudo apt install apt-transport-https
+sudo apt update
+sudo apt install code
+
+# Install texlive-full ...
+sudo apt install texlive-full
+
+# ... or install texlive-full without docs, lang packs and cjk packs ...
+# credits: https://gist.github.com/shivams/0e62b79aaef345560c11aa1862b7029c
+sudo apt install `sudo apt --assume-no install texlive-full | awk '/The following additional packages will be installed/{f=1;next} /Suggested packages/{f=0} f' | tr ' ' '\n' | grep -vP 'doc$' | grep -vP 'texlive-lang' | grep -vP 'latex-cjk' | tr '\n' ' '`
+
+# ... and install the language packs selectively. For example:
+sudo apt install texlive-lang-english texlive-lang-european texlive-lang-german
+```
+
+After everything is installed, you can now set up your document based on this template:
+
+1. Create a folder
+2. Initialized a new Git repository in this folder
+3. Run the following command:
+
+```bash
+curl -s https://raw.githubusercontent.com/hampoelz/LaTeX-Template/main/scripts/update.sh -o ../update.sh && bash ../update.sh && rm ../update.sh
+```
+
+Open the folder with vscode and you can start writing.
