@@ -51,7 +51,112 @@ In multilingual documents, just use a list of the required languages. For exampl
 
 # Preconfigured commands and environments
 
-Coming Soon
+## Custom text size
+
+Change the text size.
+
+Usage: `\tsize<size>{<Text>}`
+
+Available text sizes: `tiny`, `script`, `footnote`, `small`, `normal`, `large`, `Large`, `LARGE`, `huge`, `Huge`
+
+This results in the following command combinations:
+
+- `\tsizetiny{<Text>}`
+- `\tsizescript{<Text>}`
+- `\tsizefootnote{<Text>}`
+- `\tsizesmall{<Text>}`
+- `\tsizenormal{<Text>}`
+- `\tsizelarge{<Text>}`
+- `\tsizeLarge{<Text>}`
+- `\tsizeLARGE{<Text>}`
+- `\tsizehuge{<Text>}`
+- `\tsizeHuge{<Text>}`
+
+## Center title and table of content
+
+Make title, include table of contents and center both vertically on the page with a slight offset.
+
+Usage: `\maketitletoc`
+
+## Highlight text
+
+Highlight text with a yellow color.
+
+Usage: `\hl{<Text>}`
+
+## Align columns with custom width
+
+Add right-aligned, centered, and left-aligned table columns with custom widths.
+
+Usage:
+
+```latex
+\begin{tabular}{ L{<width>} C{<width>} R{<width>} }
+  ...
+\end{tabular}
+```
+
+Available column types:
+
+- `L{<width>}` _(left aligned column with custom width)_
+- `C{<width>}` _(center aligned column with custom width)_
+- `R{<width>}` _(right aligned column with custom width)_
+
+## Titled-Environment
+
+Indent the content of the environment by the length of a given title.
+
+Usage:
+
+```latex
+\begin{titled}{<Title>}
+  ...
+\end{titled}
+```
+
+Example:
+
+```latex
+\begin{titled}{lorem ipsum: }
+  Lorem ipsum\\
+  Lorem ipsum\\
+  ..
+\end{titled}
+```
+
+Output of Example:
+
+```
+lorem ipsum: Lorem ipsum  
+             Lorem ipsum  
+             ...  
+```
+
+## Box with remaining page size
+
+Create a new box environment with the `\restspace` command in it with the height set to the rest of the current page's available vertical space.
+
+Usage:
+
+```latex
+\begin{restofpage}[<options>]
+  ...
+\end{restofpage}
+```
+
+Example:
+
+```latex
+\begin{restofpage}[frame style, boxrule=0.5pt]
+  \includegraphics[height=\restspace]{images/lorem_picsum.jpg}
+\end{restofpage}
+```
+
+## Gray box
+
+Create a simple gray box with text for a few notes.
+
+Usage: `\graybox{<Text>}`
 
 # Preconfigured Tasks
 
