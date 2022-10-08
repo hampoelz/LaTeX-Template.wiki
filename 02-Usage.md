@@ -55,7 +55,9 @@ In multilingual documents, just use a list of the required languages. For exampl
 
 Change the text size.
 
-Usage: `\tsize<size>{<Text>}`
+- **Enabled by default:** yes
+- **Required packages:** none
+- **Usage**: `\tsize<size>{<Text>}`
 
 Available text sizes: `tiny`, `script`, `footnote`, `small`, `normal`, `large`, `Large`, `LARGE`, `huge`, `Huge`
 
@@ -76,25 +78,30 @@ This results in the following command combinations:
 
 Make title, include table of contents and center both vertically on the page with a slight offset.
 
-Usage: `\maketitletoc`
+- **Enabled by default:** no
+- **Required packages:** none
+- **Usage**: `\maketitletoc`
 
 ## Highlight text
 
 Highlight text with a yellow color.
 
-Usage: `\hl{<Text>}`
+- **Enabled by default:** yes
+- **Required packages:** `xcolor`
+- **Usage**: `\hl{<Text>}`
 
 ## Align columns with custom width
 
 Add right-aligned, centered, and left-aligned table columns with custom widths.
 
-Usage:
-
-```latex
-\begin{tabular}{ L{<width>} C{<width>} R{<width>} }
-  ...
-\end{tabular}
-```
+- **Enabled by default:** yes
+- **Required packages:** array
+- **Usage**:
+  ```latex
+  \begin{tabular}{ L{<width>} C{<width>} R{<width>} }
+    ...
+  \end{tabular}
+  ```
 
 Available column types:
 
@@ -106,26 +113,24 @@ Available column types:
 
 Indent the content of the environment by the length of a given title.
 
-Usage:
+- **Enabled by default:** no
+- **Required packages:** `enumitem`
+- **Usage**:
+  ```latex
+  \begin{titled}{<Title>}
+    ...
+  \end{titled}
+  ```
+- **Example**:
+  ```latex
+  \begin{titled}{lorem ipsum: }
+    Lorem ipsum\\
+    Lorem ipsum\\
+    ...
+  \end{titled}
+  ```
 
-```latex
-\begin{titled}{<Title>}
-  ...
-\end{titled}
-```
-
-Example:
-
-```latex
-\begin{titled}{lorem ipsum: }
-  Lorem ipsum\\
-  Lorem ipsum\\
-  ..
-\end{titled}
-```
-
-Output of Example:
-
+Output of the example:
 ```
 lorem ipsum: Lorem ipsum  
              Lorem ipsum  
@@ -136,27 +141,28 @@ lorem ipsum: Lorem ipsum
 
 Create a new box environment with the `\restspace` command in it with the height set to the rest of the current page's available vertical space.
 
-Usage:
-
-```latex
-\begin{restofpage}[<options>]
-  ...
-\end{restofpage}
-```
-
-Example:
-
-```latex
-\begin{restofpage}[frame style, boxrule=0.5pt]
-  \includegraphics[height=\restspace]{images/lorem_picsum.jpg}
-\end{restofpage}
-```
+- **Enabled by default:** no
+- **Required packages:** `tcolorbox`
+- **Usage**:
+  ```latex
+  \begin{restofpage}[<options>]
+    ...
+  \end{restofpage}
+  ```
+- **Example**:
+  ```latex
+  \begin{restofpage}[frame style, boxrule=0.5pt]
+    \includegraphics[height=\restspace]{images/lorem_picsum.jpg}
+  \end{restofpage}
+  ```
 
 ## Gray box
 
 Create a simple gray box with text for a few notes.
 
-Usage: `\graybox{<Text>}`
+- **Enabled by default:** no
+- **Required packages:** `tcolorbox`
+- **Usage**: `\graybox{<Text>}`
 
 # Preconfigured Tasks
 
