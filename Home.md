@@ -14,6 +14,7 @@
 - Update notification when opening the project
 - Clear and familiar project structure as in other projects
 - Task to clean your project _(get rid of temporary files)_
+- Preconfigured LaTeX commands and environments
 - Automatic creation of a version history timeline / or table using git _(and GitHub)_
 - Everything is customizable
 - The template can be customized and used as your own template, which then also supports updates
