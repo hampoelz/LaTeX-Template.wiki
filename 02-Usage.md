@@ -49,6 +49,10 @@ diff -u styles/main.sty
 
 In multilingual documents, just use a list of the required languages. For example `"cSpell.language": "en,de"` and `\usepackage[english,german]{babel}`
 
+# Preconfigured commands and environments
+
+Coming Soon
+
 # Preconfigured Tasks
 
 There are some pre-configured task in vscode. You can run tasks through Quick Open (`Ctrl+P`) by typing `task`, space and the command name. For example, `task update template`.
