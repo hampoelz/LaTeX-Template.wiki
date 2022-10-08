@@ -8,7 +8,7 @@ LaTeX-Document/
  +-- scripts/           
  +-- src/               # additional tex files eg. for sections
  +-- styles/            
- |   +-- commands.sty   # enable/disable predefined commands
+ |   +-- commands.sty   # enable/disable predefined commands and environments
  |   +-- custom.sty     # place for your own styles
  |   +-- history.sty    # style file for the git history
  |   +-- main.sty       # configurations, enable/disable predefined packages
