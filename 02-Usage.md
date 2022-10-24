@@ -175,6 +175,32 @@ The following vscode tasks are available:
 - `check template updates`: Check if the template contains new changes
 - `install requirements`: Install and configure all required software (Windows only)
 
+# Update
+
+When new changes are pushed into the template repository, you can update your document with the built-in update script to easily apply the changes to your document.
+
+Opening a document with vscode opens a new console window that automatically runs the `check template updates`-task and notifies you of new updates.
+
+Finally, to update, the task `update template` must be executed (e.g. via Quick Open (`Ctrl+P`) and enter `task update template`). You can now choose between the two options `run or continue` or `abort`:
+
+- `run or continue`: Start the update process or continue after the update resulted in conflicts.
+- `abort`: Can only be run after the update resulted in conflicts. It cancels the update process and restores the state before the update.
+
+**Update conflicts**
+
+If there are conflicts that cannot be resolved automatically, the update script prompts to resolve the conflicts manually.
+
+Conflicts can be resolved via git command line tools or via the vscode merge editor.
+
+Conflicting files are listed in the Version Control view (`Ctrl+Shift+G`), under the "Merge Changes" section. Clicking on an entry opens the merge editor. After the conflicts have been resolved, the merge can be accepted in the editor with the "Accept Merge"-Button or the changes can be staged in the source control view.
+
+To finish the update, the `update template`-task must be run again with the `run or continue`-option.
+
+usefull links:
+- vscode source control: https://code.visualstudio.com/docs/sourcecontrol/overview
+- vscode merge editor: https://code.visualstudio.com/updates/v1_69#_3-way-merge-editor
+- _git mergetool: https://git-scm.com/docs/git-mergetool_
+
 # Git History
 
 The template includes a pre-configured timeline and table that can visualize the Git history of the project inside the document.
