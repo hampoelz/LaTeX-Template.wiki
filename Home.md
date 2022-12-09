@@ -2,9 +2,7 @@
 
 ➡ Preconfigured LaTeX document
 
-> ℹ️ LaTeX is a awesome software packet - but unfortunately it takes time and is complicated for beginners to set up a new environment. This project tries to solve this.
-
-> ⚠ WIP - Work in Progress ⚠
+> ℹ️ This project provides configurations and scripts to increase the productivity of power users and to make it easier for newcomers to get started with LaTeX.
 
 # Features
 - One-click environment setup on Windows
