@@ -51,6 +51,8 @@ In multilingual documents, just use a list of the required languages. For exampl
 
 # Preconfigured commands and environments
 
+The template includes some preconfigured LaTeX commands and environments to simplify common scenarios. A few not-so-common ones are not enabled by default. To enable these, you must uncomment them in the `styles/commands.sty` file.
+
 ## Custom text size
 
 Change the text size.
@@ -174,6 +176,30 @@ The following vscode tasks are available:
 - `update template`: Pull template changes to your document 
 - `check template updates`: Check if the template contains new changes
 - `install requirements`: Install and configure all required software (Windows only)
+
+# Include Markdown
+
+_Wiki Coming Soon_
+
+# Include highlighted code
+
+_Wiki Coming Soon_
+
+# Include references
+
+_Wiki Coming Soon_
+
+# Recommended packages
+
+_Wiki Coming Soon_
+
+# Build the document
+
+_Wiki Coming Soon_
+
+# Live preview
+
+_Wiki Coming Soon_
 
 # Update
 
