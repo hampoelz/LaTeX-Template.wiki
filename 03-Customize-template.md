@@ -1,4 +1,4 @@
-# Customize template
+# Introduction
 
 You can create your own LaTeX template based on this project, customize everything and add your own functions, and then base your documents on it as if you were using this project as a template. Your document will then be updated based on the template you created, and you can update your template based on this template.
 
@@ -14,7 +14,7 @@ You can create your own LaTeX template based on this project, customize everythi
 3. Change some configurations in the install and update scripts as described [below](#required-changes)
 4. Commit and push changes
 
-## Required changes
+# Required changes
 
 > ℹ️ Note
 >
@@ -68,14 +68,14 @@ diff -u scripts/update.sh
 
 <br />
 
-## Optional changes
+# Optional changes
 
 - `ignore_SHAs`: Commits from the template that are not transferred when updating or creating a document.
 - `commit_msg`: Commit message used when changes are pulled from the template into the document.
 - `commit_descr`: Description added to the commit message.
 - `remote_branch`: Branch of the template repository from which changes are pulled.
 
-## Updates
+# Updates
 
 To update your custom template with the latest changes from this project, run one of the following commands from your template's root folder:
 
@@ -87,7 +87,7 @@ curl -s https://raw.githubusercontent.com/hampoelz/LaTeX-Template/main/scripts/u
 curl -s https://raw.githubusercontent.com/hampoelz/LaTeX-Template/main/scripts/update.sh -o ../update.sh && bash ../update.sh && rm ../update.sh
 ```
 
-## Usage
+# Usage
 
 In short, you can use the same [Getting Started Tutorial](01-Getting-Started) for your custom template, you just need to replace `hampoelz/LaTeX-Template` with `<username>/<repo_name>` again in the commands.
 
@@ -98,9 +98,9 @@ As an example at the [Automatic Setup (Windows)](01-Getting-Started#automatic-se
 + cmd /c curl -s https://raw.githubusercontent.com/<username>/<repo_name>/main/scripts/install.bat -o "LaTeXDocument.bat" && ".\LaTeXDocument.bat"
 ```
 
-## Additional tips
+# Recommendations
 
-### Branch protection
+## Branch protection
 
 The updater uses commit SHAs from your template to determine how up-to-date your document is. If you change the commit history, for example by rebase, the updater will not work as intended.
 
