@@ -75,6 +75,8 @@ diff -u scripts/update.sh
 - `commit_descr`: Description added to the commit message.
 - `remote_branch`: Branch of the template repository from which changes are pulled.
 
+_More detailed infos are available soon!_
+
 # Updates
 
 To update your custom template with the latest changes from this project, run one of the following commands from your template's root folder:
