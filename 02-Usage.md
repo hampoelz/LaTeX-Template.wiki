@@ -1,13 +1,25 @@
-*Table of contents*
+**Table of contents**
 
-* [Project folder structure]()
-* []()
-* []()
-* []()
-* []()
-* []()
-* []()
-* []()
+* [Project folder structure](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage#project-folder-structure)
+* [Change document language](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage#change-document-language)
+* [Preconfigured commands and environments](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage#preconfigured-commands-and-environments)
+  * [Custom text size](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage#custom-text-size)
+  * [Center title and table of content](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage#center-title-and-table-of-content)
+  * [Highlight text](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage#highlight-text)
+  * [Align columns with custom width](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage#align-columns-with-custom-width)
+  * [Titled-Environment](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage#titled-environment)
+  * [Box with remaining page size](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage#box-with-remaining-page-size)
+  * [Gray box](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage#gray-box)
+* [Preconfigured Tasks](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage#preconfigured-tasks)
+* [Include Markdown](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage#include-markdown)
+* [Include highlighted code](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage#include-highlighted-code)
+* [Enable references](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage#enable-references)
+* [Recommended packages](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage#recommended-packages)
+* [Build the document](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage#build-the-document)
+* [Live preview](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage#live-preview)
+* [Update](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage#update)
+* [Git History](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage#git-history)
+* [Automatic document release](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage#automatic-document-release)
 
 # Project folder structure
 
@@ -196,7 +208,7 @@ _Wiki Coming Soon_
 
 _Wiki Coming Soon_
 
-# Include references
+# Enable references
 
 _Wiki Coming Soon_
 
