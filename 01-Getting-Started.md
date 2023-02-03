@@ -21,6 +21,8 @@ cmd /c curl -s https://raw.githubusercontent.com/hampoelz/LaTeX-Template/main/sc
 >
 > Rename the document by replacing `LaTeXDocument` in the command with the name you want.
 
+_See [Usage](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage) section to learn more about how to use the template._
+
 ## Manual Setup (Windows)
 
 **Required software**:
@@ -44,7 +46,7 @@ curl -s https://raw.githubusercontent.com/hampoelz/LaTeX-Template/main/scripts/u
 
 Open the folder with vscode and you can start writing.
 
-_More information about the folder structure can be found below._
+_See [Usage](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage) section to learn more about how to use the template._
 
 # Linux
 
@@ -102,3 +104,5 @@ curl -s https://raw.githubusercontent.com/hampoelz/LaTeX-Template/main/scripts/u
 ```
 
 Open the folder with vscode and you can start writing.
+
+_See [Usage](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage) section to learn more about how to use the template._
