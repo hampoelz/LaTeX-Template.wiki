@@ -1,6 +1,9 @@
 **Supported Operating Systems:**
 - [x] [Windows](#windows)
+  - [Automatic Setup](#automatic-setup-windows)
+  - [Manual Setup](#manual-setup-windows)
 - [x] [Linux](#linux)
+  - [Manual Setup](#manual-setup-linux)
 
 # Windows
 
