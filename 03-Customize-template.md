@@ -21,7 +21,7 @@ You can create your own LaTeX template based on this project, customize everythi
 > In the required steps you just have to replace `LaTeX-Template` with `<username>/<repo_name>`, which is your own information about the newly created repository.
 > For example, in my case it would be `hampoelz/CustomTemplate`.
 
-### File `scripts/install.bat`
+### File "`scripts/install.bat`"
 _(for Windows usage)_
 
 Update the `gh_repo` variable _(line 11)_:
@@ -36,7 +36,7 @@ diff -u scripts/install.bat
 ```
 <br />
 
-### File `scripts/update.bat`
+### File "`scripts/update.bat`"
 _(for Windows usage)_
 
 Update the `gh_repo` variable _(line 13)_:
@@ -52,7 +52,7 @@ diff -u scripts/update.bat
 
 <br />
 
-### File `scripts/update.sh`
+### File "`scripts/update.sh`"
 _(for Linux usage)_
 
 Update the `gh_repo` variable _(line 13)_:
