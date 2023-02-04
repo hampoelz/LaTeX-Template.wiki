@@ -200,19 +200,19 @@ The following vscode tasks are available:
 - `check template updates`: Check if the template contains new changes
 - `install requirements`: Install and configure all required software (Windows only)
 
-# Recommended packages
+# Recommended and preconfigured packages
 
 Some useful packages can be activated in the file `styles/main.sty` under the "Enable or disable packages" section. To activate a package, uncomment the corresponding line. In some cases, multiple lines need to be uncommented. Related lines are marked with `|`.
 
-# Enable references
+## Bibliography management
 
 _Wiki Coming Soon_
 
-# Include highlighted code
+## Include highlighted code
 
 _Wiki Coming Soon_
 
-# Include Markdown
+## Include Markdown
 
 _Wiki Coming Soon_
 
