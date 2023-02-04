@@ -202,7 +202,7 @@ The following vscode tasks are available:
 
 # Recommended packages
 
-Some useful packages can be activated in the file `styles/main.sty`. To activate a package, uncomment the corresponding line. In some cases, multiple lines need to be uncommented. Related lines are marked with `|` in the description.
+Some useful packages can be activated in the file `styles/main.sty` under the "Enable or disable packages" section. To activate a package, uncomment the corresponding line. In some cases, multiple lines need to be uncommented. Related lines are marked with `|`.
 
 # Enable references
 
