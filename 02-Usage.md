@@ -206,7 +206,7 @@ Some useful packages can be activated in the file `styles/main.sty` under the "E
 
 ## Bibliography management
 
-To enable bibliography management using bibtex you need to uncommend the "bibliography management" section in the file `styles/main.sty`:
+To enable bibliography management using bibtex, you need to uncommend the "bibliography management" section in the file `styles/main.sty`:
 
 ```latex
 % ------- bibliography management --------
@@ -232,7 +232,7 @@ usefull links:
 
 ## Include highlighted code
 
-To enable code highlighting using the minted package you need to uncommend the "source code formatting" section in the file `styles/main.sty`:
+To enable code highlighting using the minted package, you need to uncommend the "source code formatting" section in the file `styles/main.sty`:
 
 ```latex
 % -------- source code formatting --------
@@ -267,7 +267,34 @@ To import source code from a file, you can use `\inputminted{<language>}{<file>}
 
 ## Include Markdown
 
-_Wiki Coming Soon_
+To enable Markdown support, you need to uncommend the "markdown support" line of the "markdown support" section in the file `styles/main.sty`:
+
+```latex
+% ----------- markdown support -----------
+
+    % ::::::: configuration ::::::::
+    % \PassOptionsToPackage{smartEllipses}{markdown}                  % enable ellipses
+    % \PassOptionsToPackage{hashEnumerators}{markdown}                % enable additional list declarations
+    % \PassOptionsToPackage{pipeTables,tableCaptions}{markdown}       % enable tables
+    % \PassOptionsToPackage{fencedCode}{markdown}                     % enable inline code-blocks
+    % \PassOptionsToPackage{inlineFootnotes}{markdown}                % enable inline footnotes
+    % \PassOptionsToPackage{hybrid}{markdown}                         % enable LaTeX in markdown
+    %::::::::::::::::::::::::::::::
+
+\usepackage{markdown}\def\markdownOptionOutputDir{\auxDir}          % markdown support
+```
+
+The Markdown integration offers a few configuration options to add support for tables, footnotes, and more. Depending on the requirements, the lines in the "markdown support" section under "configuration" can be uncommented for configuration.
+
+Now you can write parts of your LaTeX document with the Markdown markup language using the markdown environment:
+
+```latex
+\begin{markdown}
+  ...
+\end{markdown}
+```
+
+To include external markdown files, you can use `\markdownInput{<file>}`.
 
 # Build the document
 
