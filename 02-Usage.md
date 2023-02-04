@@ -206,7 +206,29 @@ Some useful packages can be activated in the file `styles/main.sty` under the "E
 
 ## Bibliography management
 
-_Wiki Coming Soon_
+To enable bibliography management using bibtex you need to uncommend the "bibliography management" section in the file `styles/main.sty`:
+
+```latex
+% ------- bibliography management --------
+\usepackage[                            % ┝ easier and more flexible bibliography management
+ backend=biber,                         % |
+ style=iso-numeric,                     % | or iso-authoryear
+]{biblatex}                             % |
+\addbibresource{references.bib}         % |
+```
+
+Now you can add your sources to the file `references.bib`. The file already contains examples of how to add a book or a Wikipedia article as a source.
+
+To help you get started, here are a few useful bibtex commands:
+
+- `\cite{<cite_key>}`: Add a reference to the given source. Where the `<cite_key>` is the name of your source that you specified in the `references.bib` file.
+- `\cite[<page>]{<cite_key>}`: Add a reference to the given source and refer to a certain page.
+- `\printbibliography`: Print the bibliography of the sources you referred to.
+- `\nocite{*}`: Include all entries from the database when you print the bibliography, regardless of whether they are referenced or not.
+
+usefull links:
+- bibtex wiki: https://en.wikibooks.org/wiki/LaTeX/Bibliography_Management#BibTeX
+- using bibtex: http://mirrors.ctan.org/biblio/bibtex/base/btxdoc.pdf
 
 ## Include highlighted code
 
