@@ -200,11 +200,7 @@ The following vscode tasks are available:
 - `check template updates`: Check if the template contains new changes
 - `install requirements`: Install and configure all required software (Windows only)
 
-# Include Markdown
-
-_Wiki Coming Soon_
-
-# Include highlighted code
+# Recommended packages
 
 _Wiki Coming Soon_
 
@@ -212,7 +208,11 @@ _Wiki Coming Soon_
 
 _Wiki Coming Soon_
 
-# Recommended packages
+# Include highlighted code
+
+_Wiki Coming Soon_
+
+# Include Markdown
 
 _Wiki Coming Soon_
 
