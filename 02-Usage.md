@@ -244,7 +244,7 @@ Now you can add some syntax highlighted code with the `minted` environment:
 ```latex
 \begin{minted}[<syntax>]
   ...
-\end{restofpage}
+\end{minted}
 ```
 
 For example, to highlight some Python source code, you can use the environment like this:
@@ -253,7 +253,7 @@ For example, to highlight some Python source code, you can use the environment l
 \begin{minted}[python]
   for x in "banana":
     print(x)
-\end{restofpage}
+\end{minted}
 ```
 
 To import source code from a file, you can use `\inputminted{<language>}{<file>}`.
