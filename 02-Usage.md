@@ -232,7 +232,31 @@ usefull links:
 
 ## Include highlighted code
 
-_Wiki Coming Soon_
+To enable code highlighting using the minted package you need to uncommend the "source code formatting" section in the file `styles/main.sty`:
+
+```latex
+% -------- source code formatting --------
+\PassOptionsToPackage{outputdir=\auxDir}{minted}\usepackage{minted}
+```
+
+Now you can add some syntax highlighted code with the `minted` environment:
+
+```latex
+\begin{minted}[<syntax>]
+  ...
+\end{restofpage}
+```
+
+For example, to highlight some Python source code, you can use the environment like this:
+
+```latex
+\begin{minted}[python]
+  for x in "banana":
+    print(x)
+\end{restofpage}
+```
+
+To import source code from a file, you can use `\inputminted{<language>}{<file>}`.
 
 ## Include Markdown
 
