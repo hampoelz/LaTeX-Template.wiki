@@ -286,7 +286,7 @@ To enable Markdown support, you need to uncommend the "markdown support" line of
 
 The Markdown integration offers a few configuration options to add support for tables, footnotes, and more. Depending on the requirements, the lines in the "markdown support" section under "configuration" can be uncommented for configuration.
 
-Now you can write parts of your LaTeX document with the Markdown markup language using the markdown environment:
+Now you can write parts of your LaTeX document with the Markdown markup language:
 
 ```latex
 \begin{markdown}
