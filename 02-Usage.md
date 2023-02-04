@@ -258,6 +258,13 @@ For example, to highlight some Python source code, you can use the environment l
 
 To import source code from a file, you can use `\inputminted{<language>}{<file>}`.
 
+> ℹ️ Information
+>
+> The minted package uses the Pygments python module for syntax highlighting.
+> Therefore python have to be installed on your system. You can download it from the [Python website](https://www.python.org/downloads/) or use your operating system's package manager.
+>
+> Some Python distributions include Pygments _(see some of the options under "Alternative Implementations" on the Python site)_. Otherwise, you will need to install Pygments manually. So you may need to install Pygments with pip: `pip install Pygments`.
+
 ## Include Markdown
 
 _Wiki Coming Soon_
