@@ -74,7 +74,7 @@ In multilingual documents, just use a list of the required languages. For exampl
 
 # Preconfigured commands and environments
 
-The template includes some preconfigured LaTeX commands and environments to simplify common scenarios. A few not-so-common ones are not enabled by default. To enable these, you must uncomment them in the `styles/commands.sty` file.
+The template includes some preconfigured LaTeX commands and environments to simplify common scenarios. A few not-so-common ones are not enabled by default. To enable these, you must uncomment them in the `styles/commands.sty` file. Available commands and environments, along with their documentation, are listed below:
 
 ## Custom text size
 
@@ -202,7 +202,7 @@ The following vscode tasks are available:
 
 # Recommended packages
 
-_Wiki Coming Soon_
+Some useful packages can be activated in the file `styles/main.sty`. To activate a package, uncomment the corresponding line. In some cases, multiple lines need to be uncommented. Related lines are marked with `|` in the description.
 
 # Enable references
 
