@@ -39,6 +39,12 @@ The preview will be updated automatically as soon as you save your `.tex` (for e
 
 Keyboard shortcuts supported in the preview viewer are documented on the following page: https://github.com/mozilla/pdf.js/wiki/Frequently-Asked-Questions#faq-shortcuts
 
+# Hovering and previewing features
+
+You can hover over some LaTeX expressions to see additional information such as package documentation or citation details. Equations and references can also be directly previewed.
+
+For more information about hovering and previewing features, see: https://github.com/James-Yu/LaTeX-Workshop/wiki/Hover
+
 # Change document language
 
 You can change the language of the document as well as the language of the spell checker:
