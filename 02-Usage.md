@@ -191,7 +191,7 @@ Create a simple gray box with text for a few notes.
 
 # Preconfigured Tasks
 
-There are some pre-configured task in vscode. You can run tasks through Quick Open (`Ctrl+P`) by typing `task`, space and the command name. For example, `task update template`.
+There are some pre-configured task in vscode. You can run tasks through Quick Open (<kbd>ctrl</kbd>+<kbd>P</kbd>) by typing `task`, space and the command name. For example, `task update template`.
 
 The following vscode tasks are available:
 
@@ -298,9 +298,16 @@ To include external markdown files, you can use `\markdownInput{<file>}`.
 
 # Build the document
 
-_Wiki Coming Soon_
+The LaTeX document is typically built by calling the command `Build LaTeX project` from the Command Palette (<kbd>ctrl</kbd>+<kbd>shift</kbd>+<kbd>P</kbd>) or from the `TeX` badge (<kbd>ctrl</kbd>+<kbd>alt</kbd>+<kbd>X</kbd>). To compile the document directly, you can also use the run button in vscode or the keyboard shortcut <kbd>ctrl</kbd>+<kbd>alt</kbd>+<kbd>B</kbd>.
 
-# Live preview
+The status of the current build is indicated by one of the following badges in the vscode status bar:
+- `🗸`: The document was created successfully
+- `↻ Build`: The build is in progress
+- `✗`: The build terminated with error
+
+The current build log can be viewed in the `Output`-tab (<kbd>ctrl</kbd>+<kbd>shift</kbd>+<kbd>U</kbd>) by selecting `Latex Workshop` in the dropdown. Alternatively, the log is also written to the file `out/main.log`.
+
+# Document preview
 
 _Wiki Coming Soon_
 
@@ -310,7 +317,7 @@ When new changes are pushed into the template repository, you can update your do
 
 Opening a document with vscode opens a new console window that automatically runs the `check template updates`-task and notifies you of new updates.
 
-Finally, to update, the task `update template` must be executed (e.g. via Quick Open (`Ctrl+P`) and enter `task update template`). You can now choose between the two options `run or continue` or `abort`:
+Finally, to update, the task `update template` must be executed (e.g. via Quick Open (<kbd>ctrl</kbd>+<kbd>P</kbd>) and enter `task update template`). You can now choose between the two options `run or continue` or `abort`:
 
 - `run or continue`: Start the update process or continue after the update resulted in conflicts.
 - `abort`: Can only be run after the update resulted in conflicts. It cancels the update process and restores the state before the update.
@@ -321,7 +328,7 @@ If there are conflicts that cannot be resolved automatically, the update script 
 
 Conflicts can be resolved via git command line tools or via the vscode merge editor.
 
-Conflicting files are listed in the Version Control view (`Ctrl+Shift+G`), under the "Merge Changes" section. Clicking on an entry opens the merge editor. After the conflicts have been resolved, the merge can be accepted in the editor with the "Accept Merge"-Button or the changes can be staged in the source control view.
+Conflicting files are listed in the Version Control view (<kbd>ctrl</kbd>+<kbd>shift</kbd>+<kbd>G</kbd> <kbd>G</kbd>), under the "Merge Changes" section. Clicking on an entry opens the merge editor. After the conflicts have been resolved, the merge can be accepted in the editor with the "Accept Merge"-Button or the changes can be staged in the source control view.
 
 To finish the update, the `update template`-task must be run again with the `run or continue`-option.
 
