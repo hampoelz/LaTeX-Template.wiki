@@ -55,7 +55,7 @@ _See [Usage](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage) section t
 
 ## Manual Setup (Linux)
 
-**required software**:
+**Required software**:
 
 - [git](https://gitforwindows.org/)
 - [vs-code](https://code.visualstudio.com/)
