@@ -13,7 +13,7 @@ This project comes with script that will install and configure all the necessary
 
 The script can be run multiple times to set up multiple documents.
 
-1. Navigate to the folder where you want to create a new document.
+1. Navigate to the folder where you want to create a new document
 3. Copy and paste the following command into the File Explorer address bar or into a console and press Enter:
 
 ```ps
