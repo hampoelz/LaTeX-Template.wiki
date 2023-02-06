@@ -57,7 +57,7 @@ _See [Usage](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage) section t
 
 **Required software**:
 
-- [git](https://gitforwindows.org/)
+- [git](https://git-scm.com/)
 - [vs-code](https://code.visualstudio.com/)
 - [perl](https://www.perl.org/)
 - [texlive-full](https://www.tug.org/texlive/)
