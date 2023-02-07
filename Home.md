@@ -13,7 +13,7 @@
 
 **Optimized for use with VS Code**
 - Preconfigured VS Code for use with LaTeX
-- Supports [LaTeX Workshop](), [LaTeX Utilities](), [GitLens]() and [Code Spell Checker]() and many more extensions
+- Supports [LaTeX Workshop](https://marketplace.visualstudio.com/items?itemName=James-Yu.latex-workshop), [LaTeX Utilities](https://marketplace.visualstudio.com/items?itemName=tecosaur.latex-utilities), [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens) and [Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker) and many more popular extensions
 - Use the flexibility of VS Code to edit your documents on the device of your choice and customize your IDE to your needs
 
 **Easy Updates**
