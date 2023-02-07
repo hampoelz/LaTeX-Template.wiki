@@ -333,7 +333,7 @@ Opening a document with vscode opens a new console window that automatically run
 Finally, to update, the task `update template` must be executed (e.g. via Quick Open (<kbd>ctrl</kbd>+<kbd>P</kbd>) and enter `task update template`). You can now choose between the two options `run or continue` and `abort`:
 
 - `run or continue`: Start the update process or continue after the update resulted in conflicts.
-- `abort`: Can only be run after the update resulted in conflicts. It cancels the update process and restores the state before the update.
+- `abort`: Cancel the update process and restore the state before the update. Can only be run after the update resulted in conflicts.
 
 **Update conflicts**
 
