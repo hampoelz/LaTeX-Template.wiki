@@ -5,18 +5,29 @@
 > ℹ️ This project provides configurations and scripts to increase the productivity of power users and to make it easier for newcomers to get started with LaTeX.
 
 # Features
-- One-click environment setup on Windows
-- Preconfigured vscode to work with LaTeX
-- Automatic build and release of the document on Github _(if github is used)_
-- Easy update system _(keep your documents up-to-date with the template)_
-- Update notification when opening the project
-- Clear and well-known project structure as in other projects
-- Task to clean your project _(get rid of temporary files)_
+
+**Beginner Friendly**
+- One-click installation of the complete LaTeX environment on Windows
+- Clear and common project structure as in other projects
 - Preconfigured LaTeX commands and environments
-- Automatic creation of a version history timeline / or table using git _(and GitHub)_
-- Everything is customizable
-- The template can be customized and adopted as your own template, which then also supports updates
-- Optimized for git version control
+
+**Optimized for use with VS Code**
+- Preconfigured VS Code for use with LaTeX
+- Supports [LaTeX Workshop](), [LaTeX Utilities](), [GitLens]() and [Code Spell Checker]() and many more extensions
+- Use the flexibility of VS Code to edit your documents on the device of your choice and customize your IDE to your needs
+
+**Easy Updates**
+- Keep your documents up to date with the template
+- Notification of updates when opening the project
+
+**Git and GitHub integration**
+- Fully compatible with git version control
+- Automatic generation of a version history in the document
+- Automatically create and publish the document to GitHub (if GitHub is used)
+
+**Customizable**
+- Everything can be customized and configured
+- The template can be customized and adopted as your own template (Advanced features such as updates and Git/GitHub integration can also be adopted in the process)
 
 # Table of contents
 
