@@ -13,7 +13,7 @@
     * [Titled-Environment](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage#titled-environment)
     * [Box with remaining page size](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage#box-with-remaining-page-size)
     * [Gray box](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage#gray-box)
-* [Preconfigured Tasks](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage#preconfigured-tasks)
+* [Preconfigured Scripts/Tasks](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage#preconfigured-scripts-tasks)
 * [Recommended and preconfigured packages](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage#recommended-and-preconfigured-packages)
     * [Bibliography management](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage#bibliography-management)
     * [Include highlighted code](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage#include-highlighted-code)
@@ -216,7 +216,7 @@ Create a simple gray box with text for a few notes.
 - **Required packages:** `tcolorbox`
 - **Usage**: `\graybox{<Text>}`
 
-# Preconfigured Tasks
+# Preconfigured Scripts/Tasks
 
 There are some pre-configured task in vscode. You can run tasks through Quick Open (<kbd>ctrl</kbd>+<kbd>P</kbd>) by typing `task`, space and the command name. For example, `task update template`.
 
