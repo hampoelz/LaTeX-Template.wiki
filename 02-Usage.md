@@ -26,7 +26,7 @@
 
 ```
 LaTeX-Document/         
- +-- images/            # put your figures in here
+ +-- images/            # place for your figures
  +-- out/               # temporary and log files
  |   +-- main.pdf       # output pdf is also saved in the out folder
  +-- scripts/           
