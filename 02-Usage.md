@@ -57,7 +57,7 @@ You can view the preview of your document side-by-side with the file you are edi
 
 If you want to preview your document in a separated window, you can do that with the browser by calling the command `View LaTeX PDF file in web browser`.
 
-The preview will be updated automatically as soon as you save your `.tex` (for example using the keyboard shortcut <kbd>ctrl</kbd>+<kbd>S</kbd>). Depending on the size of the document, it may take some time for your changes to become visible as the document is first compiled in the background.
+The preview will be updated automatically as soon as you save your `.tex` file. (for example using the keyboard shortcut <kbd>ctrl</kbd>+<kbd>S</kbd>) Depending on the size of the document, it may take some time for your changes to become visible as the document is first compiled in the background.
 
 Keyboard shortcuts supported in the preview viewer are documented on the following page: https://github.com/mozilla/pdf.js/wiki/Frequently-Asked-Questions#faq-shortcuts
 
