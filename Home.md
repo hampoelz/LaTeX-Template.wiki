@@ -23,11 +23,11 @@
 **Git and GitHub integration**
 - Fully compatible with git version control
 - Automatic generation of a version history in the document
-- Automatically create and publish the document to GitHub (if GitHub is used)
+- Automatically create and publish the document to GitHub _(if GitHub is used)_
 
 **Customizable**
 - Everything can be customized and configured
-- The template can be customized and adopted as your own template (Advanced features such as updates and Git/GitHub integration can also be adopted in the process)
+- The template can be customized and adopted as your own template _(Advanced features such as updates and Git/GitHub integration can also be adopted in the process)_
 
 # Table of contents
 
