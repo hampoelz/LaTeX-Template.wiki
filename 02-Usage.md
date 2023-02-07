@@ -192,7 +192,7 @@ lorem ipsum: Lorem ipsum
 
 ## Box with remaining page size
 
-Create a new box environment with the `\restspace` command in it with the height set to the rest of the current page's available vertical space.
+Create a new box environment in which you can use the `\restspace` command. Where `\restspace` is replaced with the height of the current page's available vertical space.
 
 - **Enabled by default:** no
 - **Required packages:** `tcolorbox`
