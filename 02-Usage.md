@@ -284,7 +284,7 @@ For example, to highlight some Python source code, you can use the environment l
 \end{minted}
 ```
 
-To import source code from a file, you can use `\inputminted{<language>}{<file>}`.
+To import source code from a file, you can use `\inputminted{<syntax>}{<file>}`.
 
 > ℹ️ Information
 >
