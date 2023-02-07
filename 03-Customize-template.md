@@ -1,3 +1,13 @@
+**Table of contents**
+
+* [Introduction](#introduction)
+* [Required changes](#required-changes)
+* [Optional changes](#optional-changes)
+* [Updates](#updates)
+* [Usage](#usage)
+* [Recommendations](#recommendations)
+  * [Branch protection](#branch-protection)
+
 # Introduction
 
 You can create your own LaTeX template based on this project, customize everything and add your own functions, and then base your documents on it as if you were using this project as a template. Your document will then be updated based on the template you created, and you can update your template based on this template.
