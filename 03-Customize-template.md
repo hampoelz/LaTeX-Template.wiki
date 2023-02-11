@@ -112,6 +112,8 @@ As an example at the [Automatic Setup (Windows)](01-Getting-Started#automatic-se
 
 # Recommendations
 
+The following sections are only recommendations, so note that the examples can be adapted to your own needs.
+
 ## Branch protection
 
 The updater uses commit SHAs from your template to determine how up-to-date your document is. If you change the commit history, for example by rebase, the updater will not work as intended.
@@ -126,3 +128,16 @@ To avoid such issues, it is recommended to protect your main branch to allow cha
    * [x] Do not allow bypassing the above settings
 
 _For more information about branch protection, see https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/defining-the-mergeability-of-pull-requests/about-protected-branches_
+
+## Squash merging
+
+To avoid unnecessary commits, the pull requests should be squash merged to combine all commits from the head branch into a single commit in the base branch. Be aware, that this will create a new commit with a new SHA. However, this is only a recommendation and you should decide for yourself which merge strategy option makes the most sense for each individual merge.
+
+In order not to accidentally use a different merge option, you can only allow squash merges:
+
+1. Open the `Settings` page of your template's Github repository
+2. Enable/Disable the following options in the "Pull Requests" section:
+   * [ ] Allow merge commits
+   * [x] Allow squash merging
+     * Default to pull request title and commit details
+   * [ ] Allow rebase merging
