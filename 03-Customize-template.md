@@ -117,7 +117,7 @@ The following sections are only recommendations, so note that the examples can b
 
 ## Branch protection
 
-The updater uses commit SHAs from your template to determine how up-to-date your document is. If you change the commit history, for example by rebase, the updater will not work as intended.
+The updater uses commit SHAs from your template to determine how up-to-date your document is. If you change the commit history, for example by rebase or a force push, the updater will not work as intended.
 
 To avoid such issues, it is recommended to protect your main branch to allow changes only by pull requests:
 
