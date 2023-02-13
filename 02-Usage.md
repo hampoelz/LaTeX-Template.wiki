@@ -50,7 +50,7 @@ The status of the current build is indicated by one of the following badges in t
 - `↻ Build`: The build is in progress
 - `✗`: The build terminated with error
 
-The current build log can be viewed in the `Output`-tab (<kbd>ctrl</kbd>+<kbd>shift</kbd>+<kbd>U</kbd>) by selecting `Latex Workshop` in the dropdown. Alternatively, the log is also written to the file `out/main.log`.
+The current build log can be viewed in the `Output`-tab (<kbd>ctrl</kbd>+<kbd>shift</kbd>+<kbd>U</kbd>) by selecting `Latex Compiler` in the dropdown. Alternatively, the log is also written to the file `out/main.log`.
 
 # Document preview
 
