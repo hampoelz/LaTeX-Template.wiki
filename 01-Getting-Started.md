@@ -22,7 +22,7 @@ cmd /c curl -s https://raw.githubusercontent.com/hampoelz/LaTeX-Template/main/sc
 
 > ℹ️ Note
 >
-> Rename the document by replacing `LaTeXDocument` in the command with the name you want.
+> Rename the document's directory directly by replacing `LaTeXDocument` in the command with the name you want.
 
 _See [Usage](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage) section to learn more about how to use the template._
 
