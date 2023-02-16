@@ -110,7 +110,6 @@ The template includes some preconfigured LaTeX commands and environments to simp
 Change the text size.
 
 - **Enabled by default:** yes
-- **Required packages:** none
 - **Usage**: `\tsize<size>{<Text>}`
 
 Available text sizes: `tiny`, `script`, `footnote`, `small`, `normal`, `large`, `Large`, `LARGE`, `huge`, `Huge`
@@ -133,7 +132,6 @@ This results in the following command combinations:
 Make title, include table of contents and center both vertically on the page with a slight offset.
 
 - **Enabled by default:** no
-- **Required packages:** none
 - **Usage**: `\maketitletoc`
 
 ## Highlight text
@@ -141,7 +139,6 @@ Make title, include table of contents and center both vertically on the page wit
 Highlight text with a yellow color.
 
 - **Enabled by default:** yes
-- **Required packages:** `xcolor`
 - **Usage**: `\hl{<Text>}`
 
 ## Align columns with custom width
@@ -149,7 +146,6 @@ Highlight text with a yellow color.
 Add right-aligned, centered, and left-aligned table columns with custom widths.
 
 - **Enabled by default:** yes
-- **Required packages:** array
 - **Usage**:
   ```latex
   \begin{tabular}{ L{<width>} C{<width>} R{<width>} }
@@ -168,7 +164,6 @@ Available column types:
 Indent the content of the environment by the length of a given title.
 
 - **Enabled by default:** no
-- **Required packages:** `enumitem`
 - **Usage**:
   ```latex
   \begin{titled}{<Title>}
@@ -196,7 +191,6 @@ lorem ipsum: Lorem ipsum
 Create a new box environment in which you can use the `\restspace` command. Where `\restspace` is replaced with the height of the current page's available vertical space.
 
 - **Enabled by default:** no
-- **Required packages:** `tcolorbox`
 - **Usage**:
   ```latex
   \begin{restofpage}[<options>]
@@ -215,7 +209,6 @@ Create a new box environment in which you can use the `\restspace` command. Wher
 Create a simple gray box with text for a few notes.
 
 - **Enabled by default:** no
-- **Required packages:** `tcolorbox`
 - **Usage**: `\graybox{<Text>}`
 
 # Preconfigured Scripts/Tasks
