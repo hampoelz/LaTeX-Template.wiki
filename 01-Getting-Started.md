@@ -17,12 +17,12 @@ The script can be run multiple times to set up multiple documents.
 3. Copy and paste the following command into the File Explorer address bar or into a console and press Enter:
 
 ```ps
-cmd /c curl -s https://raw.githubusercontent.com/hampoelz/LaTeX-Template/main/scripts/install.bat -o LaTeXDocument.bat && .\LaTeXDocument.bat
+cmd /v /c "set "NAME=LaTeXDocument" && curl -s https://raw.githubusercontent.com/hampoelz/LaTeX-Template/main/scripts/install.bat -o "!NAME!.bat" && ".\!NAME!.bat""
 ```
 
 > ℹ️ Note
 >
-> Name the folder of document files directly by replacing `LaTeXDocument` in the command with the name you want.
+> Name the folder of document files directly by replacing `LaTeXDocument` at the beginning of the command with the name you want.
 
 _See [Usage](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage) section to learn more about how to use the template._
 
