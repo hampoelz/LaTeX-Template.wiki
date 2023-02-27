@@ -23,23 +23,90 @@
 * [Git History](02-Usage#git-history)
 * [Automatic document release](02-Usage#automatic-document-release)
 
+# Basics
+
+To understand the documentation of this template and to be able to use the provided functions, no basic knowledge is required. However, the template is basically a collection of tools and configurations only. Therefore, basic knowledge in LaTeX is still necessary to achieve the desired result. Knowledge about VS Code and about the Git version control is also recommended for the advanced use of the template.
+
+To help you get started with LaTeX here is a collection of useful links:
+
+* Getting Started
+  * [Basics](https://en.wikibooks.org/wiki/LaTeX/Basics)
+  * [Modular Documents](https://en.wikibooks.org/wiki/LaTeX/Modular_Documents)
+  * [FAQ](https://en.wikibooks.org/wiki/LaTeX/FAQ)
+  * [How to get help](https://en.wikibooks.org/wiki/LaTeX/How_to_get_help)
+
+* Common Elements
+  * [Document Structure](https://en.wikibooks.org/wiki/LaTeX/Document_Structure)
+  * [Text Formatting](https://en.wikibooks.org/wiki/LaTeX/Text_Formatting)
+  * [Paragraph Formatting](https://en.wikibooks.org/wiki/LaTeX/Paragraph_Formatting)
+  * [Colors](https://en.wikibooks.org/wiki/LaTeX/Colors)
+  * [Fonts](https://en.wikibooks.org/wiki/LaTeX/Fonts)
+  * [List Structures](https://en.wikibooks.org/wiki/LaTeX/List_Structures)
+  * [Special Characters](https://en.wikibooks.org/wiki/LaTeX/Special_Characters)
+  * [Internationalization](https://en.wikibooks.org/wiki/LaTeX/Internationalization)
+  * [Rotations](https://en.wikibooks.org/wiki/LaTeX/Rotations)
+  * [Tables](https://en.wikibooks.org/wiki/LaTeX/Tables)
+  * [Title creation](https://en.wikibooks.org/wiki/LaTeX/Title_Creation)
+  * [Page Layout](https://en.wikibooks.org/wiki/LaTeX/Page_Layout)
+  * [Customizing Page Headers and Footers‎](https://en.wikibooks.org/wiki/LaTeX/Customizing_Page_Headers_and_Footers)
+  * [Importing Graphics](https://en.wikibooks.org/wiki/LaTeX/Importing_Graphics)
+  * [Floats, Figures and Captions](https://en.wikibooks.org/wiki/LaTeX/Floats,_Figures_and_Captions)
+  * [Footnotes and Margin Notes](https://en.wikibooks.org/wiki/LaTeX/Footnotes_and_Margin_Notes)
+  * [Hyperlinks](https://en.wikibooks.org/wiki/LaTeX/Hyperlinks)
+  * [Labels and Cross-referencing](https://en.wikibooks.org/wiki/LaTeX/Labels_and_Cross-referencing)
+  * [Initials](https://en.wikibooks.org/wiki/LaTeX/Initials)
+
+* Mechanics
+  * [Errors and Warnings](https://en.wikibooks.org/wiki/LaTeX/Errors_and_Warnings)
+  * [Lengths](https://en.wikibooks.org/wiki/LaTeX/Lengths)
+  * [Counters](https://en.wikibooks.org/wiki/LaTeX/Counters)
+  * [Boxes](https://en.wikibooks.org/wiki/LaTeX/Boxes)
+  * [Rules and Struts](https://en.wikibooks.org/wiki/LaTeX/Rules_and_Struts)
+
+* Technical Text
+  * [Mathematics](https://en.wikibooks.org/wiki/LaTeX/Mathematics)
+  * [Advanced Mathematics](https://en.wikibooks.org/wiki/LaTeX/Advanced_Mathematics)
+  * [Theorems](https://en.wikibooks.org/wiki/LaTeX/Theorems)
+  * [Chemical Graphics](https://en.wikibooks.org/wiki/LaTeX/Chemical_Graphics)
+  * [Algorithms](https://en.wikibooks.org/wiki/LaTeX/Algorithms)
+  * [Source Code Listings](https://en.wikibooks.org/wiki/LaTeX/Source_Code_Listings)
+  * [Linguistics](https://en.wikibooks.org/wiki/LaTeX/Linguistics)
+
+* Special Pages
+  * [Indexing](https://en.wikibooks.org/wiki/LaTeX/Indexing)
+  * [Glossary](https://en.wikibooks.org/wiki/LaTeX/Glossary)
+  * [Bibliography Management](https://en.wikibooks.org/wiki/LaTeX/Bibliography_Management)
+  * [More Bibliographies](https://en.wikibooks.org/wiki/LaTeX/More_Bibliographies)
+
+* Special Documents
+  * [Scientific Reports (Bachelor Report, Master Thesis, Dissertation)](https://en.wikibooks.org/wiki/LaTeX/Scientific_Reports)
+  * [Letters](https://en.wikibooks.org/wiki/LaTeX/Letters)
+  * [Presentations](https://en.wikibooks.org/wiki/LaTeX/Presentations)
+  * [Teacher's Corner](https://en.wikibooks.org/wiki/LaTeX/Teacher%27s_Corner)
+  * [Curriculum Vitae](https://en.wikibooks.org/wiki/LaTeX/Curriculum_Vitae)
+  * [Academic Journals (MLA, APA, etc.)](https://en.wikibooks.org/wiki/LaTeX/Academic_Journals)
+
 # Project folder structure
+
+The template uses a common folder structure to keep even larger documents organized. Therefore it is recommended to stick to this folder structure. However, it is not absolutely necessary.
 
 ```
 LaTeX-Document/         
- +-- images/            # place for your figures
- +-- out/               # temporary and log files
- |   +-- main.pdf       # output pdf is also saved in the out folder
+ +-- images/            # folder for your images, figures, ...
+ +-- out/               # folder for temporary and log files
+ |   +-- main.pdf       # output pdf (is also saved in the out folder)
  +-- scripts/           
- +-- src/               # additional tex files eg. for sections
- +-- styles/            
- |   +-- commands.sty   # enable/disable predefined commands and environments
- |   +-- custom.sty     # place for your own styles
+ +-- src/               # folder for additional tex files for modular documents
+ +-- styles/            # folder for style files
+ |   +-- commands.sty   # style file to enable/disable predefined commands and environments
+ |   +-- custom.sty     # style file for your own styles
  |   +-- history.sty    # style file for the git history
- |   +-- main.sty       # configurations, enable/disable predefined packages
+ |   +-- main.sty       # style file for configurations, enable/disable predefined packages
  +-- main.tex           # main file for writing the document
  +-- references.bib     # file for bibtex references when enabled
 ```
+
+* The `images` folder: 
 
 # Build the document
 
