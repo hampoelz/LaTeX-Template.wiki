@@ -94,15 +94,15 @@ The template uses a common folder structure to keep even larger documents organi
 ```
 LaTeX-Document/         
  +-- images/            # folder for your images, figures, ...
- +-- out/               # folder for temporary- and log files
- |   +-- main.pdf       # output pdf (is also saved in the out folder)
+ +-- out/               # folder for temporary and log files
+ |   +-- main.pdf       # finished pdf file (also saved in the out folder)
  +-- scripts/           
  +-- src/               # folder for additional tex files for modular documents
- +-- styles/            # folder for style files
- |   +-- commands.sty   # style file to enable/disable predefined commands and environments
- |   +-- custom.sty     # style file for your own styles
+ +-- styles/            # folder for style and configuration files
+ |   +-- commands.sty   # file to enable/disable predefined commands and environments
+ |   +-- custom.sty     # style file for your own styles, commands and environments
  |   +-- history.sty    # style file for the git history
- |   +-- main.sty       # style file for configurations, enable/disable predefined packages
+ |   +-- main.sty       # file for configurations, enable/disable predefined packages
  +-- main.tex           # main file for writing the document
  +-- references.bib     # file for bibtex references when enabled
 ```
