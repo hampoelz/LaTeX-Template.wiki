@@ -94,7 +94,7 @@ The template uses a common folder structure to keep even larger documents organi
 ```
 LaTeX-Document/         
  +-- images/            # folder for your images, figures, ...
- +-- out/               # folder for temporary and log files
+ +-- out/               # folder for temporary- and log files
  |   +-- main.pdf       # output pdf (is also saved in the out folder)
  +-- scripts/           
  +-- src/               # folder for additional tex files for modular documents
