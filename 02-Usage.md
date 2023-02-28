@@ -150,6 +150,9 @@ diff -u .vscode/settings.json
 + 5     "cSpell.language": "de",
   6     "latex-workshop.latex.outDir": "%DIR%/out",
 ```
+
+You may also need to install the related language extension. To do this, run Quick Open (<kbd>strg</kbd>+<kbd>P</kbd>) in VS Code, enter the following command and change it to your desired language: `ext install streetsidesoftware.code-spell-checker-german`
+
 <br />
 
 **Document Language:** In the file `styles/main.sty`, change the configuration `\usepackage[english]{babel}` to your language:
