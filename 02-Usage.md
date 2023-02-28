@@ -171,7 +171,7 @@ In multilingual documents, just use a list of the required languages. For exampl
 
 # Preconfigured commands and environments
 
-The template includes some preconfigured LaTeX commands and environments to simplify common scenarios. A few not-so-common ones are not enabled by default. To enable these, you must uncomment them in the `styles/commands.sty` file. You may also need to comment out required packages, optionally you can add the required packages on your own. Available commands and environments, along with their documentation, are listed below:
+The template includes some preconfigured LaTeX commands and environments to simplify common scenarios. A few not-so-common ones are not enabled by default. To enable these, you must uncomment them in the `styles/commands.sty` file. You may also need to comment out required packages, optionally you can add them yourself. Available commands and environments, along with their documentation, are listed below:
 
 ## Custom text size
 
