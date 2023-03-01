@@ -107,8 +107,6 @@ LaTeX-Document/
  +-- references.bib     # file for bibtex references when enabled
 ```
 
-* The `images` folder: 
-
 # Build the document
 
 The LaTeX document is typically built by calling the command `Build LaTeX project` from the Command Palette (<kbd>ctrl</kbd>+<kbd>shift</kbd>+<kbd>P</kbd>) or from the `TeX` badge (<kbd>ctrl</kbd>+<kbd>alt</kbd>+<kbd>X</kbd>). To compile the document directly, you can also use the run button in vscode or the keyboard shortcut <kbd>ctrl</kbd>+<kbd>alt</kbd>+<kbd>B</kbd>.
