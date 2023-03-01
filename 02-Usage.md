@@ -112,7 +112,7 @@ LaTeX-Document/
 The LaTeX document is typically built by calling the command `Build LaTeX project` from the Command Palette (<kbd>ctrl</kbd>+<kbd>shift</kbd>+<kbd>P</kbd>) or from the `TeX` badge (<kbd>ctrl</kbd>+<kbd>alt</kbd>+<kbd>X</kbd>). To compile the document directly, you can also use the run button in vscode or the keyboard shortcut <kbd>ctrl</kbd>+<kbd>alt</kbd>+<kbd>B</kbd>.
 
 The status of the current build is indicated by one of the following badges in the vscode status bar:
-- `🗸`: The document was created successfully
+- `✓`: The document was created successfully
 - `↻ Build`: The build is in progress
 - `✗`: The build terminated with error
 
