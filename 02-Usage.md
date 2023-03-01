@@ -315,7 +315,7 @@ To enable bibliography management using bibtex, you need to uncommend the "bibli
 \addbibresource{references.bib}         % |
 ```
 
-Now you can add your sources to the file `references.bib`. The file already contains examples of how to add a book or a Wikipedia article as a source. To uncomment a example, add an `@` at the beginning of the source.
+Now you can add your sources to the file `references.bib`. The file already contains examples of how to add a book or a Wikipedia article as a source. To uncomment an example, add an `@` at the beginning of the source.
 
 To help you get started, here are a few useful bibtex commands:
 
