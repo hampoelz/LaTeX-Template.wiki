@@ -19,7 +19,7 @@
     * [Bibliography management](#bibliography-management)
     * [Include highlighted code](#include-highlighted-code)
     * [Include Markdown](#include-markdown)
-* [Custom fonts](#custom-fonts)
+* [Custom document font](#custom-document-font)
 * [Update](#update)
 * [Git History](#git-history)
 * [Automatic document release](#automatic-document-release)
@@ -394,7 +394,7 @@ Now you can write parts of your LaTeX document with the Markdown markup language
 
 To include external markdown files, you can use `\markdownInput{<file>}`.
 
-# Custom fonts
+# Custom document font
 
 _Wiki coming soon_
 
