@@ -149,7 +149,7 @@ diff -u .vscode/settings.json
   6     "latex-workshop.latex.outDir": "%DIR%/out",
 ```
 
-You may also need to install the related language extension. To do this, run Quick Open (<kbd>strg</kbd>+<kbd>P</kbd>) in VS Code, enter the following command and change it to your desired language: `ext install streetsidesoftware.code-spell-checker-german`
+You may also need to install the related language extension. To do this, run Quick Open (<kbd>ctrl</kbd>+<kbd>P</kbd>) in VS Code, enter the following command and change it to your desired language: `ext install streetsidesoftware.code-spell-checker-german`
 
 <br />
 
