@@ -396,7 +396,19 @@ To include external markdown files, you can use `\markdownInput{<file>}`.
 
 # Custom document font
 
-_Wiki coming soon_
+To set a custom font for your document, you must add the following font files to the fonts folder:
+
+Required font files:
+- `FontName-Bold.ttf`
+- `FontName-BoldItalic.ttf`
+- `FontName-Italic.ttf`
+- `FontName-Regular.ttf`
+
+Optional font files _(for mono font)_:
+- `FontNameMono-Regular.ttf`
+- `FontNameMono-Bold.ttf`
+
+To apply the font to the document, you need to change the configuration under the "document fonts" section in the `styles/main.sty` file. Set `\setmainfont{}` and optionally `\setmonofont{}` to your `FontName`.
 
 # Update
 
