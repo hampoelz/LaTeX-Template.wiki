@@ -443,6 +443,23 @@ Example of the git history timeline and table:
 
 <img src="https://user-images.githubusercontent.com/28979769/185666600-d7de15ac-d80f-48d8-8345-83ec0f1bc8d7.png" alt="table" width="600" />
 
+<br />
+<br />
+
+So to create a new entry in your timeline/table, you need to create a Git commit.
+
+To do this, open the Version Control view (<kbd>ctrl</kbd>+<kbd>shift</kbd>+<kbd>G</kbd> <kbd>G</kbd>). Under the first section "Changes" you will find a list of changed files since your last commit. If you click on a file, you will see the changes you have made to the file.
+
+Now hover over a changed file in the list and click the `+` icon to add it to the commit. (also called staging) To add (stage) all changed files, move the mouse pointer over the "Changes" section title and click the `+` icon.
+
+When you have staged the files/changes you want, just type a message describing the changes in the top text box. This message will be added to your timeline/table. Finally, click the "Commit" button to complete the commit.
+
+Under the "Commits" section you will find all the commits of the document with additional information and actions.
+
+useful links:
+- vscode source control: https://code.visualstudio.com/docs/sourcecontrol/overview
+- Git manual: https://git-scm.com/book/en/
+
 # Automatic document release 
 
 This template comes with a pre-configured GitHub workflow that will create and publish your document if the document is in a branch named `main`. By default the release part is disabled.
