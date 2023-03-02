@@ -118,6 +118,8 @@ The status of the current build is indicated by one of the following badges in t
 
 The current build log can be viewed in the `Output`-tab (<kbd>ctrl</kbd>+<kbd>shift</kbd>+<kbd>U</kbd>) by selecting `Latex Compiler` in the dropdown. Alternatively, the log is also written to the file `out/main.log`.
 
+If the created PDF is not updated even though no error occurred when creating the document, check that your filenames do not contain umlauts and run the `clean` task _(see section [Preconfigured Scripts/Tasks](#preconfigured-scriptstasks))_ to clean up temporary files.
+
 # Document preview
 
 You can view the preview of your document side-by-side with the file you are editing and see changes reflected as you edit. You can open the preview or switch between views, by calling the command `View LaTeX PDF` from the Command Palette (<kbd>ctrl</kbd>+<kbd>shift</kbd>+<kbd>P</kbd>) or from the `TeX` badge (<kbd>ctrl</kbd>+<kbd>alt</kbd>+<kbd>X</kbd>). To switch directly, you can also use the preview button in vscode or the keyboard shortcut <kbd>ctrl</kbd>+<kbd>alt</kbd>+<kbd>V</kbd> in the editor.
@@ -127,6 +129,8 @@ If you want to preview your document in a separated window, you can do that with
 The preview will be updated automatically as soon as you save your `.tex` file. (for example using the keyboard shortcut <kbd>ctrl</kbd>+<kbd>S</kbd>) Depending on the size of the document, it may take some time for your changes to become visible as the document is first compiled in the background.
 
 Keyboard shortcuts supported in the preview viewer are documented on the following page: https://github.com/mozilla/pdf.js/wiki/Frequently-Asked-Questions#faq-shortcuts
+
+If the document preview does not update even though no error occurred when creating the document, check that your filenames do not contain umlauts and run the `clean` task _(see section [Preconfigured Scripts/Tasks](#preconfigured-scriptstasks))_ to clean up temporary files.
 
 # Hovering and previewing features
 
