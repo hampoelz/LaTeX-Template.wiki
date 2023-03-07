@@ -8,6 +8,7 @@
 * [Change document language](#change-document-language)
 * [Preconfigured commands and environments](#preconfigured-commands-and-environments)
     * [Custom text size](#custom-text-size)
+    * [Unnumbered sections](#unnumbered-sections)
     * [Center title and table of content](#center-title-and-table-of-content)
     * [Highlight text](#highlight-text)
     * [Align columns with custom width](#align-columns-with-custom-width)
@@ -200,6 +201,25 @@ This results in the following command combinations:
 - `\tsizeLARGE{<Text>}`
 - `\tsizehuge{<Text>}`
 - `\tsizeHuge{<Text>}`
+
+## Unnumbered sections
+
+Create a section that is not numbered.
+
+- **Enabled by default:** yes
+- **Required packages:** none
+- **Usage**: `\unnumbered<section>{<Title>}`
+
+Available sections: `Part`, `Section`, `Subsection`, `Subsubsection`, `Paragraph`, `Subparagraph`
+
+This results in the following command combinations:
+
+- `\unnumberedPart{<Title>}`
+- `\unnumberedSection{<Title>}`
+- `\unnumberedSubsection{<Title>}`
+- `\unnumberedSubsubsection{<Title>}`
+- `\unnumberedParagraph{<Title>}`
+- `\unnumberedSubparagraph{<Title>}`
 
 ## Center title and table of content
 
