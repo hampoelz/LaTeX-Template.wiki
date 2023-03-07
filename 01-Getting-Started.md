@@ -24,6 +24,8 @@ cmd /v /c "set "NAME=LaTeXDocument" && curl -s https://raw.githubusercontent.com
 >
 > Name the folder of document files directly by replacing `LaTeXDocument` at the beginning of the command with the name you want.
 
+> _If compilation of the document is not possible after successful installation, try to restart VS Code._
+
 _See [Usage](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage) section to learn more about how to use the template._
 
 ## Manual Setup (Windows)
