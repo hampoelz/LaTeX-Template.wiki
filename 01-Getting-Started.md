@@ -1,4 +1,4 @@
-**Supported Operating Systems:**
+## **Supported Operating Systems:**
 - [x] [Windows](#windows)
   - [Automatic Setup](#automatic-setup-windows)
   - [Manual Setup](#manual-setup-windows)
@@ -9,7 +9,7 @@
 
 ## Automatic Setup (Windows)
 
-This project comes with script that will install and configure all the necessary software on first run and set up your document based on this template.
+This project comes with script that will install and configure all the necessary software on first run and set up your document based on this template. 
 
 The script can be run multiple times to set up multiple documents.
 
@@ -37,6 +37,8 @@ _See [Usage](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage) section t
 - [latexmk](https://ctan.org/pkg/latexmk/)
 - [luatex](https://ctan.org/pkg/luatex)
 - [lacheck](https://ctan.org/pkg/lacheck)
+
+> **It is not recommended to use MikTeX!**
 
 After everything is installed, set up your document based on this template:
 
