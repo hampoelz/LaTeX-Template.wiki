@@ -16,7 +16,7 @@ _Depending on what programs you have already installed could be up to ~5 GB down
 The script can be run multiple times to set up multiple documents.
 
 1. Navigate to the folder where you want to create a new document
-3. Copy and paste the following command into the File Explorer address bar or into a console and press Enter:
+3. Copy and paste the following command into the File Explorer address bar or into a console and press <kbd>Enter</kbd>:
 
 ```ps
 cmd /v /c "set "NAME=LaTeXDocument" && curl -s https://raw.githubusercontent.com/hampoelz/LaTeX-Template/main/scripts/install.bat -o "!NAME!.bat" && ".\!NAME!.bat""
@@ -24,7 +24,9 @@ cmd /v /c "set "NAME=LaTeXDocument" && curl -s https://raw.githubusercontent.com
 
 > Name the folder of document files directly by replacing `LaTeXDocument` at the beginning of the command with the name you want.
 
-> _If compilation of the document is not possible after successful installation, try to restart VS Code._
+> _Troubleshooting:_
+> - _Installation gets stuck on a Texlive package: Try to press <kbd>Enter</kbd>_
+> - _Document Compilation is not possible after successful installation: Try to restart VS Code._
 
 _See [Usage](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage) section to learn more about how to use the template._
 
