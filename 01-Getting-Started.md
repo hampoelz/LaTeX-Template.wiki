@@ -22,7 +22,7 @@ The script can be run multiple times to set up multiple documents.
 cmd /v /c "set "NAME=LaTeXDocument" && curl -s https://raw.githubusercontent.com/hampoelz/LaTeX-Template/main/scripts/install.bat -o "!NAME!.bat" && ".\!NAME!.bat""
 ```
 
-> Name the folder of document files directly by replacing `LaTeXDocument` at the beginning of the command with the name you want.
+Name the folder of document files directly by replacing `LaTeXDocument` at the beginning of the command with the name you want.
 
 > _Troubleshooting:_
 > - _Installation gets stuck on a Texlive package: Try to press <kbd>Enter</kbd>_
