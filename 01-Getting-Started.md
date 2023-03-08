@@ -9,7 +9,9 @@
 
 ## Automatic Setup (Windows)
 
-This project comes with script that will install and configure all the necessary software on first run and set up your document based on this template. 
+This project comes with script that will install and configure all the necessary software on first run and set up your document based on this template.
+
+_Depending on what programs you have already installed could be up to ~5 GB downloaded and installed._
 
 The script can be run multiple times to set up multiple documents.
 
@@ -20,8 +22,6 @@ The script can be run multiple times to set up multiple documents.
 cmd /v /c "set "NAME=LaTeXDocument" && curl -s https://raw.githubusercontent.com/hampoelz/LaTeX-Template/main/scripts/install.bat -o "!NAME!.bat" && ".\!NAME!.bat""
 ```
 
-> ℹ️ Note
->
 > Name the folder of document files directly by replacing `LaTeXDocument` at the beginning of the command with the name you want.
 
 > _If compilation of the document is not possible after successful installation, try to restart VS Code._
