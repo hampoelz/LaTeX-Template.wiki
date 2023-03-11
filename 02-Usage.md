@@ -9,6 +9,7 @@
 * [Preconfigured commands and environments](#preconfigured-commands-and-environments)
     * [Custom text size](#custom-text-size)
     * [Unnumbered sections](#unnumbered-sections)
+    * [Section title page / Big section](#section-title-page--big-section)
     * [Center title and table of content](#center-title-and-table-of-content)
     * [Highlight text](#highlight-text)
     * [Align columns with custom width](#align-columns-with-custom-width)
@@ -220,6 +221,14 @@ This results in the following command combinations:
 - `\unnumberedSubsubsection{<Title>}`
 - `\unnumberedParagraph{<Title>}`
 - `\unnumberedSubparagraph{<Title>}`
+
+## Section title page / Big section
+
+Create a new "big" section where the title and chapter number take up a full page. Optionally, you can also label the section directly to refer to it later on.
+
+- **Enabled by default:** yes
+- **Required packages:** none
+- **Usage**: `\bigsection[<Section Label>]{<Section Title>}`
 
 ## Center title and table of content
 
