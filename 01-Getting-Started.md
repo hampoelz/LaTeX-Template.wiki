@@ -11,7 +11,7 @@
 
 This project comes with script that will install and configure all the necessary software on first run and set up your document based on this template.
 
-_Depending on what programs you have already installed could be up to ~5 GB downloaded and installed._
+_Depending on what programs you have already installed up to ~5 GB could be downloaded and installed._
 
 The script can be run multiple times to set up multiple documents.
 
