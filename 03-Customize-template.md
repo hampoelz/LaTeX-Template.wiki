@@ -124,7 +124,7 @@ To avoid such issues, it is recommended to protect your main branch to allow cha
 1. Open the `Settings`->`Branches` page of your template's Github repository
 2. Add a new rule for your main branch and enable the following options:
    * [x] Require a pull request before merging
-   * [x] Require status checks to pass before merging _(you should select the status check `Build`)_
+   * [x] Require status checks to pass before merging _(select the status check `Build`)_
      * [x] Require branches to be up to date before merging
    * [x] Do not allow bypassing the above settings
 
