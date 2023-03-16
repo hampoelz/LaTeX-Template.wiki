@@ -36,13 +36,12 @@ _See [Usage](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage) section t
 
 - [git](https://gitforwindows.org/)
 - [vs-code](https://code.visualstudio.com/)
-- [perl](https://www.perl.org/) _([strawberry-perl](https://strawberryperl.com/) for example)_
 - a TeX distribution _([miktex](https://miktex.org/) or [texlive](https://www.tug.org/texlive/) for example)_
 - [latexmk](https://ctan.org/pkg/latexmk/)
 - [luatex](https://ctan.org/pkg/luatex)
 - [lacheck](https://ctan.org/pkg/lacheck)
 
-> **It is not recommended to use MikTeX!**
+> **It is not recommended to use MikTeX!** If you still want to use MikTeX, make sure you have a [perl](https://www.perl.org/) distribution _([strawberry-perl](https://strawberryperl.com/) for example)_ installed on your system.
 
 After everything is installed, set up your document based on this template:
 
@@ -66,7 +65,6 @@ _See [Usage](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage) section t
 
 - [git](https://git-scm.com/)
 - [vs-code](https://code.visualstudio.com/)
-- [perl](https://www.perl.org/)
 - [texlive-full](https://www.tug.org/texlive/)
 - [jq](https://stedolan.github.io/jq/) (only required on devices with ARM architecture)
 
