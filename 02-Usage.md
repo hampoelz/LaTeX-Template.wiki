@@ -81,14 +81,6 @@ To help you get started with LaTeX here is a collection of useful links:
   * [Bibliography Management](https://en.wikibooks.org/wiki/LaTeX/Bibliography_Management)
   * [More Bibliographies](https://en.wikibooks.org/wiki/LaTeX/More_Bibliographies)
 
-* Special Documents
-  * [Scientific Reports (Bachelor Report, Master Thesis, Dissertation)](https://en.wikibooks.org/wiki/LaTeX/Scientific_Reports)
-  * [Letters](https://en.wikibooks.org/wiki/LaTeX/Letters)
-  * [Presentations](https://en.wikibooks.org/wiki/LaTeX/Presentations)
-  * [Teacher's Corner](https://en.wikibooks.org/wiki/LaTeX/Teacher%27s_Corner)
-  * [Curriculum Vitae](https://en.wikibooks.org/wiki/LaTeX/Curriculum_Vitae)
-  * [Academic Journals (MLA, APA, etc.)](https://en.wikibooks.org/wiki/LaTeX/Academic_Journals)
-
 # Project folder structure
 
 The template uses a common folder structure to keep even larger documents organized. Therefore it is recommended to stick to this folder structure. However, it is not absolutely necessary.
