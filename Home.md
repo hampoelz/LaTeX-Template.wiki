@@ -1,6 +1,6 @@
-# General
+# LaTeX Template
 
-➡ Preconfigured LaTeX document
+➡ **Pre-configured LaTeX document** _- optimized for [VS Code](https://code.visualstudio.com/) editor and [Git](https://git-scm.com/)/[Github](https://github.com/) version control_
 
 > ℹ️ This project provides configurations and scripts to increase the productivity of power users and to make it easier for newcomers to get started with LaTeX.
 
