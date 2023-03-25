@@ -134,6 +134,8 @@ _For more information about branch protection, see https://docs.github.com/en/re
 
 To avoid unnecessary commits, the pull requests should be squash merged to combine all commits from the head branch into a single commit in the base branch. Be aware, that this will create a new commit with a new SHA. However, this is only a recommendation and you should decide for yourself which merge strategy option makes the most sense for each individual merge.
 
+When updating your template, make sure that you do not remove the picked commits SHAs from the commit message! This would cause the updater not to work as intended.
+
 In order not to accidentally use a different merge option, you can only allow squash merges:
 
 1. Open the `Settings` page of your template's Github repository
