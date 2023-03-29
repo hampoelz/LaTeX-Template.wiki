@@ -35,3 +35,7 @@
 * [01 Getting Started](01-Getting-Started)
 * [02 Usage](02-Usage)
 * [03 Customize template](03-Customize-template)
+
+# Examples
+
+_Examples will be available soon._
