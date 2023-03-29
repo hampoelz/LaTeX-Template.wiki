@@ -38,7 +38,7 @@
 
 # Examples
 
-_Examples will be available soon._
+_Some examples will be available soon._
 
 ---
 
