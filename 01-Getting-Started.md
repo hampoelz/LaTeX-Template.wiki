@@ -46,7 +46,7 @@ _See [Usage](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage) section t
 After everything is installed, set up your document based on this template:
 
 1. The first thing you need to do is create a new folder where the document will come
-2. Initialized a new Git repository in this folder using the `git init` command
+2. Initialize a new Git repository in this folder using the `git init` command
 3. Run the following command:
 
 ```ps
@@ -104,7 +104,7 @@ sudo apt install texlive-lang-english texlive-lang-european texlive-lang-german
 After everything is installed, you can now set up your document based on this template:
 
 1. Create a folder
-2. Initialized a new Git repository in this folder
+2. Initialize a new Git repository in this folder
 3. Run the following command:
 
 ```bash
