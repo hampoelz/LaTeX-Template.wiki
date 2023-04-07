@@ -66,7 +66,7 @@ _See [Usage](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage) section t
 - [git](https://git-scm.com/)
 - [vs-code](https://code.visualstudio.com/)
 - [texlive-full](https://www.tug.org/texlive/)
-- [jq](https://stedolan.github.io/jq/) (only required on devices with ARM architecture)
+- [jq](https://stedolan.github.io/jq/) _(only required on devices with ARM architecture)_
 
 If you're using a Debian-based distribution, use these commands to install everything:
 
