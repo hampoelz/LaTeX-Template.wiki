@@ -19,8 +19,8 @@
     * [Gray box](#gray-box)
 * [Preconfigured Scripts/Tasks](#preconfigured-scriptstasks)
 * [Recommended and preconfigured packages](#recommended-and-preconfigured-packages)
-    * [Bibliography management](#bibliography-management)
-    * [Include highlighted code](#include-highlighted-code)
+    * [Bibliography management](#bibliography-management) _(bibtex)_
+    * [Include highlighted code](#include-highlighted-code) _(minted)_
     * [Include Markdown](#include-markdown)
 * [Custom document font](#custom-document-font)
 * [Update](#update)
