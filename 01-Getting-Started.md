@@ -64,6 +64,7 @@ _See [Usage](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage) section t
 **Required software**:
 
 - [git](https://git-scm.com/) _≥ v2.22_
+- [perl](https://www.perl.org/)
 - [vs-code](https://code.visualstudio.com/)
 - [texlive-full](https://www.tug.org/texlive/)
 - [jq](https://stedolan.github.io/jq/) _(only required on devices with ARM architecture)_
