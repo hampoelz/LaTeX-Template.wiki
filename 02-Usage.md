@@ -240,6 +240,8 @@ Make title, include table of contents and center both vertically on the page wit
 - **Required packages:** none
 - **Usage**: `\maketitletoc`
 
+This is convenient for small tables of contents because it improves the look. For tables of contents larger than one page, this command can lead to an undesirable look.
+
 ## Highlight text
 
 Highlight text with a yellow color.
