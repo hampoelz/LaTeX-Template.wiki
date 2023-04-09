@@ -36,7 +36,7 @@ _See [Usage](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage) section t
 
 - [git](https://gitforwindows.org/) _≥ v2.22_
 - [vs-code](https://code.visualstudio.com/)
-- a TeX distribution _([miktex](https://miktex.org/) or [texlive](https://www.tug.org/texlive/) for example)_
+- a TeX distribution _([texlive](https://www.tug.org/texlive/) or [miktex](https://miktex.org/) for example)_
 - [latexmk](https://ctan.org/pkg/latexmk/)
 - [luatex](https://ctan.org/pkg/luatex)
 - [lacheck](https://ctan.org/pkg/lacheck)
