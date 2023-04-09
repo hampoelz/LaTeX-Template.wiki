@@ -68,7 +68,7 @@ _See [Usage](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage) section t
 - [texlive-full](https://www.tug.org/texlive/)
 - [jq](https://stedolan.github.io/jq/) _(only required on devices with ARM architecture)_
 
-It is recommended to use an ArchLinux-based distribution, as the latest packages are available there:
+It is recommended to use an **ArchLinux-based distribution**, as the latest packages are available there:
 
 ```bash
 # Install git, perl, jq and texlive
@@ -81,22 +81,22 @@ cd visual-studio-code-bin
 makepkg -si
 ```
 
-If you're using a Debian-based distribution, use these commands to install everything:
+If you're using a **Debian-based distribution**, use these commands to install everything:
 
 > ⚠️ Warning
 >
 > The `texlive-full` package takes up around 6GB of disk space, you can save around 3GB by installing texlive without docs, lang packs and cjk packs. Below you will find a tutorial.
-
+ 
 ```bash
 # Install git, perl and jq
 sudo apt install git perl jq
-
+ 
 # Install vs-code
 # credits: https://code.visualstudio.com/docs/setup/linux
 sudo apt install wget gpg
 wget -qO- https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor > packages.microsoft.gpg
 sudo install -D -o root -g root -m 644 packages.microsoft.gpg /etc/apt/keyrings/packages.microsoft.gpg
-sudo sh -c 'echo "deb [arch=amd64,arm64,armhf signed-by=/etc/apt/keyrings/packages.microsoft.gpg] https://packages.microsoft.com/repos/code stable main" > /etc/apt/sources.list.d/vscode.list'
+sudo sh -c 'echo "deb [arch=amd64,arm64,armhf signed-by=/etc/apt/keyrings/packages.microsoft.gpg] https://packages.microsoft.com/repos/code stable main" /etc/apt/sources.list.d/vscode.list'
 rm -f packages.microsoft.gpg
 
 sudo apt install apt-transport-https
