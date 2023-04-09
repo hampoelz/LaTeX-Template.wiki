@@ -68,6 +68,19 @@ _See [Usage](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage) section t
 - [texlive-full](https://www.tug.org/texlive/)
 - [jq](https://stedolan.github.io/jq/) _(only required on devices with ARM architecture)_
 
+It is recommended to use an ArchLinux-based distribution, as the latest packages are available there:
+
+```bash
+# Install git, perl, jq and texlive
+sudo pacman -S git perl jq texlive-most texlive-latexextra texlive-bibtexextra biber
+
+# Install vs-code
+sudo pacman -S --needed git base-devel
+git clone https://aur.archlinux.org/visual-studio-code-bin.git
+cd visual-studio-code-bin
+makepkg -si
+```
+
 If you're using a Debian-based distribution, use these commands to install everything:
 
 > ⚠️ Warning
