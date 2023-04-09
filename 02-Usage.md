@@ -398,7 +398,7 @@ To import source code from a file, you can use `\inputminted{<syntax>}{<file>}`.
 > The minted package uses the Pygments python module for syntax highlighting.
 > Therefore Python have to be installed on your system. You can download it from the [Python website](https://www.python.org/downloads/) or use your operating system's package manager.
 >
-> Some Python distributions do not include Pygments _(see some of the options under "Alternative Implementations" on the Python site)_. So you may need to install Pygments manually with pip: `pip install Pygments`.
+> Some Python distributions do not include Pygments _(see some of the options under "Alternative Implementations" on the Python site)_. So you may need to install Pygments manually with pip: `pip install Pygments`. You can check if Pygments is successfully installed on your system by running the command `pygmentize --help` in a console window.
 
 ## Include Markdown
 
