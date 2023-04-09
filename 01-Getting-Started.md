@@ -26,7 +26,7 @@ Name the folder of document files directly by replacing `LaTeXDocument` at the b
 
 > _Troubleshooting:_
 > - _Installation gets stuck on a Texlive package: Try to press <kbd>Enter</kbd>_
-> - _Document Compilation is not possible after successful installation: Try to restart VS Code._
+> - _Building the document is not possible after successful installation: Try to restart VS Code._
 
 _See [Usage](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage) section to learn more about how to use the template._
 
@@ -34,7 +34,7 @@ _See [Usage](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage) section t
 
 **Required software**:
 
-- [git](https://gitforwindows.org/)
+- [git](https://gitforwindows.org/) _≥ v2.22_
 - [vs-code](https://code.visualstudio.com/)
 - a TeX distribution _([miktex](https://miktex.org/) or [texlive](https://www.tug.org/texlive/) for example)_
 - [latexmk](https://ctan.org/pkg/latexmk/)
@@ -63,7 +63,7 @@ _See [Usage](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage) section t
 
 **Required software**:
 
-- [git](https://git-scm.com/)
+- [git](https://git-scm.com/) _≥ v2.22_
 - [vs-code](https://code.visualstudio.com/)
 - [texlive-full](https://www.tug.org/texlive/)
 - [jq](https://stedolan.github.io/jq/) _(only required on devices with ARM architecture)_
