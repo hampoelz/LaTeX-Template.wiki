@@ -361,7 +361,7 @@ To help you get started, here are a few useful bibtex commands:
 - `\printbibliography`: Print the bibliography of the sources you referred to.
 - `\nocite{*}`: Include all entries from the database when you print the bibliography, regardless of whether they are referenced or not.
 
-usefull links:
+useful links:
 - bibtex wiki: https://en.wikibooks.org/wiki/LaTeX/Bibliography_Management#BibTeX
 - using bibtex: http://mirrors.ctan.org/biblio/bibtex/base/btxdoc.pdf
 
@@ -470,7 +470,7 @@ Conflicting files are listed in the Version Control view (<kbd>ctrl</kbd>+<kbd>s
 
 To finish the update, the `update template`-task must be run again with the `run or continue`-option.
 
-usefull links:
+useful links:
 - vscode source control: https://code.visualstudio.com/docs/sourcecontrol/overview
 - vscode merge editor: https://code.visualstudio.com/updates/v1_69#_3-way-merge-editor
 - _git mergetool: https://git-scm.com/docs/git-mergetool_
