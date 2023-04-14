@@ -49,10 +49,9 @@ The following examples were created with different templates, however, they are 
   - [LaTeX-Science-Template.pdf](https://github.com/hampoelz/LaTeX-Science-Template/releases/download/build/LaTeX-Science-Template.pdf)_, source code: [hampoelz/LaTeX-Science-Template/tests/](https://github.com/hampoelz/LaTeX-Science-Template/tree/main/tests)_
 
 * **Using [HTL_LaTeX-Template](https://github.com/hampoelz/HTL_LaTeX-Template):**
-  - [HTL_Diplomarbeit_Lastenheft.pdf](https://github.com/hampoelz/HTL_Diplomarbeit_Lastenheft/releases/download/build/HTL_Diplomarbeit_Lastenheft.pdf)_, source code: [hampoelz/HTL_Diplomarbeit_Lastenheft](https://github.com/hampoelz/HTL_Diplomarbeit_Lastenheft)_
   - HTL_Lastenlift
-  - HTL_Emily-Telemetry
-  - HTL_Energieversorgung
+  - [HTL_Diplomarbeit_Lastenheft.pdf](https://github.com/hampoelz/HTL_Diplomarbeit_Lastenheft/releases/download/build/HTL_Diplomarbeit_Lastenheft.pdf)_, source code: [hampoelz/HTL_Diplomarbeit_Lastenheft](https://github.com/hampoelz/HTL_Diplomarbeit_Lastenheft)_
+  - HTL_Emily_Telemetry
 
 * **Using [HTL_Thesis-Template](https://github.com/hampoelz/HTL_Thesis-Template):**
   - [HTL_Thesis-Template.pdf](https://github.com/hampoelz/HTL_Thesis-Template/releases/download/build/HTL_Thesis-Template.pdf)_, source code: [hampoelz/HTL_Thesis-Template](https://github.com/hampoelz/HTL_Thesis-Template)_
