@@ -362,8 +362,8 @@ To help you get started, here are a few useful bibtex commands:
 - `\nocite{*}`: Include all entries from the database when you print the bibliography, regardless of whether they are referenced or not.
 
 useful links:
-- bibtex wiki: https://en.wikibooks.org/wiki/LaTeX/Bibliography_Management#BibTeX
-- using bibtex: http://mirrors.ctan.org/biblio/bibtex/base/btxdoc.pdf
+- documentation: http://mirrors.ctan.org/biblio/bibtex/base/btxdoc.pdf
+- wikibook: https://en.wikibooks.org/wiki/LaTeX/Bibliography_Management#BibTeX
 
 ## Include highlighted code
 
