@@ -4,6 +4,15 @@
 
 > ℹ️ This project provides configurations and scripts to increase the productivity of power users and to make it easier for newcomers to get started with LaTeX.
 
+# Table of contents
+
+* [Home](home)
+  * [Features](#features)
+  * [Examples](#examples)
+* [01 Getting Started](01-Getting-Started)
+* [02 Usage](02-Usage)
+* [03 Customize template](03-Customize-template)
+
 # Features
 
 **Beginner Friendly**
@@ -29,13 +38,6 @@
 **Customizable**
 - Everything can be customized and configured
 - The template can be customized and adopted as your own template _(Advanced features such as updates and Git/GitHub integration can also be adopted in the process)_
-
-# Table of contents
-
-* [Home](home)
-* [01 Getting Started](01-Getting-Started)
-* [02 Usage](02-Usage)
-* [03 Customize template](03-Customize-template)
 
 # Examples
 
