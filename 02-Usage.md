@@ -188,22 +188,22 @@ Change the text size.
 
 - **Enabled by default:** yes
 - **Required packages:** none
-- **Usage**: `\tsize<size>{<Text>}`
+- **Usage**: `\tsize<size>{<text>}`
 
 Available text sizes: `tiny`, `script`, `footnote`, `small`, `normal`, `large`, `Large`, `LARGE`, `huge`, `Huge`
 
 This results in the following command combinations:
 
-- `\tsizetiny{<Text>}`
-- `\tsizescript{<Text>}`
-- `\tsizefootnote{<Text>}`
-- `\tsizesmall{<Text>}`
-- `\tsizenormal{<Text>}`
-- `\tsizelarge{<Text>}`
-- `\tsizeLarge{<Text>}`
-- `\tsizeLARGE{<Text>}`
-- `\tsizehuge{<Text>}`
-- `\tsizeHuge{<Text>}`
+- `\tsizetiny{<text>}`
+- `\tsizescript{<text>}`
+- `\tsizefootnote{<text>}`
+- `\tsizesmall{<text>}`
+- `\tsizenormal{<text>}`
+- `\tsizelarge{<text>}`
+- `\tsizeLarge{<text>}`
+- `\tsizeLARGE{<text>}`
+- `\tsizehuge{<text>}`
+- `\tsizeHuge{<text>}`
 
 ## Unnumbered sections
 
@@ -211,18 +211,18 @@ Create a section that is not numbered.
 
 - **Enabled by default:** yes
 - **Required packages:** none
-- **Usage**: `\unnumbered<section>{<Title>}`
+- **Usage**: `\unnumbered<section>{<title>}`
 
 Available sections: `Part`, `Section`, `Subsection`, `Subsubsection`, `Paragraph`, `Subparagraph`
 
 This results in the following command combinations:
 
-- `\unnumberedPart{<Title>}`
-- `\unnumberedSection{<Title>}`
-- `\unnumberedSubsection{<Title>}`
-- `\unnumberedSubsubsection{<Title>}`
-- `\unnumberedParagraph{<Title>}`
-- `\unnumberedSubparagraph{<Title>}`
+- `\unnumberedPart{<title>}`
+- `\unnumberedSection{<title>}`
+- `\unnumberedSubsection{<title>}`
+- `\unnumberedSubsubsection{<title>}`
+- `\unnumberedParagraph{<title>}`
+- `\unnumberedSubparagraph{<title>}`
 
 ## Section title page / Big section
 
@@ -230,7 +230,7 @@ Create a new "big" section where the title and chapter number take up a full pag
 
 - **Enabled by default:** yes
 - **Required packages:** none
-- **Usage**: `\bigsection[<Section Label>]{<Section Title>}`
+- **Usage**: `\bigsection[<section label>]{<section title>}`
 
 ## Center title and table of content
 
@@ -248,7 +248,7 @@ Highlight text with a yellow color.
 
 - **Enabled by default:** yes
 - **Required packages:** `xcolor`
-- **Usage**: `\hl{<Text>}`
+- **Usage**: `\hl{<text>}`
 
 ## Align columns with custom width
 
@@ -277,7 +277,7 @@ Indent the content of the environment by the length of a given title.
 - **Required packages:** `enumitem`
 - **Usage**:
   ```latex
-  \begin{titled}{<Title>}
+  \begin{titled}{<title>}
     ...
   \end{titled}
   ```
@@ -322,7 +322,7 @@ Create a simple gray box with text for a few notes.
 
 - **Enabled by default:** no
 - **Required packages:** `tcolorbox`
-- **Usage**: `\graybox{<Text>}`
+- **Usage**: `\graybox{<text>}`
 
 # Preconfigured Scripts/Tasks
 
