@@ -45,18 +45,18 @@ _Some examples will be available soon._
 
 The following examples were created with different templates, however, they are based on this project:
 
-* **Using [LaTeX-Science-Template](https://github.com/hampoelz/LaTeX-Science-Template):**
+* **Using [LaTeX-Science-Template](https://github.com/hampoelz/LaTeX-Science-Template/wiki):**
   - [LaTeX-Science-Template.pdf](https://github.com/hampoelz/LaTeX-Science-Template/releases/download/build/LaTeX-Science-Template.pdf)_, source code: [hampoelz/LaTeX-Science-Template/tests/](https://github.com/hampoelz/LaTeX-Science-Template/tree/main/tests)_
 
-* **Using [HTL_LaTeX-Template](https://github.com/hampoelz/HTL_LaTeX-Template):**
+* **Using [HTL_LaTeX-Template](https://github.com/hampoelz/HTL_LaTeX-Template/wiki):**
   - HTL_Lastenlift
   - [HTL_Diplomarbeit_Lastenheft.pdf](https://github.com/hampoelz/HTL_Diplomarbeit_Lastenheft/releases/download/build/HTL_Diplomarbeit_Lastenheft.pdf)_, source code: [hampoelz/HTL_Diplomarbeit_Lastenheft](https://github.com/hampoelz/HTL_Diplomarbeit_Lastenheft)_
   - HTL_Emily_Telemetry
 
-* **Using [HTL_Thesis-Template](https://github.com/hampoelz/HTL_Thesis-Template):**
+* **Using [HTL_Thesis-Template](https://github.com/hampoelz/HTL_Thesis-Template/wiki):**
   - [HTL_Thesis-Template.pdf](https://github.com/hampoelz/HTL_Thesis-Template/releases/download/build/HTL_Thesis-Template.pdf)_, source code: [hampoelz/HTL_Thesis-Template](https://github.com/hampoelz/HTL_Thesis-Template)_
 
-* **Using [HTL_Labor-Template](https://github.com/hampoelz/HTL_Labor-Template):**
+* **Using [HTL_Labor-Template](https://github.com/hampoelz/HTL_Labor-Template/wiki):**
   - [HTL_Labor-Template.pdf](https://github.com/hampoelz/HTL_Labor-Template/releases/download/build/HTL_Labor-Template.pdf)_, source code: [hampoelz/HTL_Labor-Template/tests/](https://github.com/hampoelz/HTL_Labor-Template/tree/main/tests)_
   - [HTL_Labor_AktiveFilter.pdf](https://github.com/hampoelz/HTL_Labor_AktiveFilter/releases/download/build/HTL_Labor_AktiveFilter.pdf)_, source code: [hampoelz/HTL_Labor_AktiveFilter](https://github.com/hampoelz/HTL_Labor_AktiveFilter)_
   - HTL_Labor_StromquelleNIV
