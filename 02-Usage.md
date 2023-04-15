@@ -475,7 +475,7 @@ useful links:
 - vscode merge editor: https://code.visualstudio.com/updates/v1_69#_3-way-merge-editor
 - _git mergetool: https://git-scm.com/docs/git-mergetool_
 
-If you manage your document in a github repository, a workflow called "Automated Update" is automatically started every day. This action creates a pull request when an update occurs. (if there are no merge conflicts) If the workflow fails, it is recommended to do the update manually via the update task as described above.
+If you manage your document in a github repository, a workflow called "Automated Update" is automatically started every day. This action creates a pull request when an update occurs. (if there are no merge conflicts) To enable this, you need to activate the appropriate permissions in your repository settings at "Actions" > "General" that the workflow can automatically create a pull request. If the workflow fails, it is recommended to do the update manually via the update task as described above.
 
 # Git History
 
