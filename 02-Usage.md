@@ -25,7 +25,9 @@
 * [Custom document font](#custom-document-font)
 * [Update](#update)
 * [Git History](#git-history)
-* [Automatic document release](#automatic-document-release)
+* [GitHub Workflows](#github-workflows)
+  * [Automatic document release](#automatic-document-release)
+  * [Automatic updates](#automatic-updates)
 
 # Basics
 
@@ -475,8 +477,6 @@ useful links:
 - vscode merge editor: https://code.visualstudio.com/updates/v1_69#_3-way-merge-editor
 - _git mergetool: https://git-scm.com/docs/git-mergetool_
 
-If you manage your document in a github repository, a workflow called "Automated Update" is automatically started every day. This action creates a pull request when an update occurs. (if there are no merge conflicts) To enable this, you need to activate the appropriate permissions in your repository settings at "Actions" > "General" that the workflow can automatically create a pull request. If the workflow fails, it is recommended to do the update manually via the update task as described above.
-
 # Git History
 
 The template includes a pre-configured timeline and table that can visualize the Git history of the project inside the document.
@@ -513,10 +513,18 @@ useful links:
 - vscode source control: https://code.visualstudio.com/docs/sourcecontrol/overview
 - Git manual: https://git-scm.com/book/en/
 
-# Automatic document release 
+# GitHub Workflows
+
+## Automatic document release 
 
 This template comes with a pre-configured GitHub workflow that will create and publish your document if the document is in a branch named `main`. By default the release part is disabled.
 
-To enable it, use git to create a new tag called `build`.
+To enable it, create a new release in your Github repository and tag it with `build`.
 
-If you are not familiar with the Git CLI, you can also create a new release in your Github repository and tag it with `build`.
+## Automatic updates
+
+If you manage your document in a github repository, a workflow called "Automated Update" is automatically started every day. This action creates a pull request when an update occurs. (As long as there are no merge conflicts) If the workflow fails, it is recommended to do the update manually via the update task as described above.
+
+To enable this feature, you need to activate the permissions, that the workflow can create pull requests, in your repository settings at "Actions" > "General" > "Workflow permissions".
+
+However, due to GitHub limitations, updates that modify workflow files cannot be committed automatically. Also, workflows that would be triggered on new pull requests are not triggered automatically in this case. To work around these GitHub restrictions, you can add a secret variable called `UPDATE_TOKEN` with a personal access token (PAT) to your repository. This PAT must have access to the "workflow" and "repo" scopes.
