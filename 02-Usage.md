@@ -517,14 +517,14 @@ useful links:
 
 ## Automatic document release 
 
-This template comes with a pre-configured GitHub workflow that will create and publish your document if the document is in a branch named `main`. By default the release part is disabled.
+This template comes with a pre-configured GitHub workflow called "Automated Build" that will create and publish your document if the document is in a branch named `main`. By default the release part is disabled.
 
 To enable it, create a new release in your Github repository and tag it with `build`.
 
 ## Automatic updates
 
-If you manage your document in a github repository, a workflow called "Automated Update" is automatically started every day. This action creates a pull request when an update occurs. (As long as there are no merge conflicts) If the workflow fails, it is recommended to do the update manually via the update task as described above.
+A workflow called "Automated Update" is automatically started every day. This action creates a pull request when new updates are available. (As long as there are no merge conflicts) If the workflow fails, it is recommended to do the update manually via the update task as described in the section [Update](#update). By default, automatic pull requests are disabled.
 
-To enable this feature, you need to activate the permissions, that the workflow can create pull requests, in your repository settings at "Actions" > "General" > "Workflow permissions".
+To enable this feature, you must enable the permission for the workflow to create pull requests in your repository settings under "Actions" > "General" > "Workflow permissions".
 
 However, due to GitHub limitations, updates that modify workflow files cannot be committed automatically. Also, workflows that would be triggered on new pull requests are not triggered automatically in this case. To work around these GitHub restrictions, you can add a secret variable called `UPDATE_TOKEN` with a personal access token (PAT) to your repository. This PAT must have access to the "workflow" and "repo" scopes.
