@@ -49,7 +49,7 @@ The following examples were created with different templates, however, they are 
   - [LaTeX-Science-Template.pdf](https://github.com/hampoelz/LaTeX-Science-Template/releases/download/build/LaTeX-Science-Template.pdf)_, source code: [hampoelz/LaTeX-Science-Template/tests/](https://github.com/hampoelz/LaTeX-Science-Template/tree/main/tests)_
 
 * **Using [HTL_LaTeX-Template](https://github.com/hampoelz/HTL_LaTeX-Template/wiki):**
-  - HTL_Lastenlift
+  - [HTL_Lastenlift](https://github.com/hampoelz/HTL_Lastenlift/releases/download/build/HTL_Lastenlift.pdf)_, source code: [hampoelz/HTL_Lastenlift](https://github.com/hampoelz/HTL_Lastenlift)_
   - [HTL_Diplomarbeit_Lastenheft.pdf](https://github.com/hampoelz/HTL_Diplomarbeit_Lastenheft/releases/download/build/HTL_Diplomarbeit_Lastenheft.pdf)_, source code: [hampoelz/HTL_Diplomarbeit_Lastenheft](https://github.com/hampoelz/HTL_Diplomarbeit_Lastenheft)_
   - HTL_Emily_Telemetry
 
