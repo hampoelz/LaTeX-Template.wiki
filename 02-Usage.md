@@ -379,7 +379,7 @@ To enable code highlighting using the minted package, you need to uncommend the 
 Now you can add some syntax highlighted code with the `minted` environment:
 
 ```latex
-\begin{minted}[<syntax>]
+\begin{minted}{<syntax>}
   ...
 \end{minted}
 ```
@@ -387,7 +387,7 @@ Now you can add some syntax highlighted code with the `minted` environment:
 For example, to highlight some Python source code, you can use the environment like this:
 
 ```latex
-\begin{minted}[python]
+\begin{minted}{python}
   for x in "banana":
     print(x)
 \end{minted}
