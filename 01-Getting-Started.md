@@ -9,7 +9,7 @@
 
 ## Automatic Setup (Windows)
 
-This project comes with script that will install and configure all the necessary software on first run and set up your document based on this template. No administrative permissions are required.
+This project includes a script that will install and configure all the necessary software on first run and set up your document based on this template. No administrative permissions are required.
 
 _Depending on what programs you have already installed up to ~5 GB could be downloaded and installed._
 
