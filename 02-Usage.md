@@ -12,6 +12,7 @@
     * [Unnumbered sections](#unnumbered-sections)
     * [Section title page / Big section](#section-title-page--big-section)
     * [Center title and table of content](#center-title-and-table-of-content)
+    * [Page break in table of contents](#page-break-in-table-of-contents)
     * [Highlight text](#highlight-text)
     * [Align columns with custom width](#align-columns-with-custom-width)
     * [Titled-Environment](#titled-environment)
@@ -243,6 +244,16 @@ Make title, include table of contents and center both vertically on the page wit
 - **Usage**: `\maketitletoc`
 
 This is convenient for small tables of contents because it improves the look. For tables of contents larger than one page, this command can lead to an undesirable look.
+
+## Page break in table of contents
+
+Add a page break to the table of contents.
+
+- **Enabled by default:** no
+- **Required packages:** none
+- **Usage**: `\tocbreak`
+
+The command is used like a section or unnumberedSection command, however instead of adding a new section, a page break is added to the table of contents. 
 
 ## Highlight text
 
