@@ -190,7 +190,7 @@ The template includes some preconfigured LaTeX commands and environments to simp
 Change the text size.
 
 - **Enabled by default:** yes
-- **Required packages:** none
+- **Used packages:** none
 - **Usage**: `\tsize<size>{<text>}`
 
 Available text sizes: `tiny`, `script`, `footnote`, `small`, `normal`, `large`, `Large`, `LARGE`, `huge`, `Huge`
@@ -213,7 +213,7 @@ This results in the following command combinations:
 Create a section that is not numbered.
 
 - **Enabled by default:** yes
-- **Required packages:** none
+- **Used packages:** none
 - **Usage**: `\unnumbered<section>{<title>}`
 
 Available sections: `Part`, `Section`, `Subsection`, `Subsubsection`, `Paragraph`, `Subparagraph`
@@ -232,7 +232,7 @@ This results in the following command combinations:
 Create a new "big" section where the title and chapter number take up a full page. Optionally, you can also label the section directly to refer to it later on.
 
 - **Enabled by default:** yes
-- **Required packages:** none
+- **Used packages:** none
 - **Usage**: `\bigsection[<section label>]{<section title>}`
 
 ## Center title and table of content
@@ -240,7 +240,7 @@ Create a new "big" section where the title and chapter number take up a full pag
 Make title, include table of contents and center both vertically on the page with a slight offset.
 
 - **Enabled by default:** no
-- **Required packages:** none
+- **Used packages:** none
 - **Usage**: `\maketitletoc`
 
 This is convenient for small tables of contents because it improves the look. For tables of contents larger than one page, this command can lead to an undesirable look.
@@ -250,7 +250,7 @@ This is convenient for small tables of contents because it improves the look. Fo
 Add a page break to the table of contents.
 
 - **Enabled by default:** no
-- **Required packages:** none
+- **Used packages:** none
 - **Usage**: `\tocbreak`
 
 The command is used like a section or unnumberedSection command, however instead of adding a new section, a page break is added to the table of contents. 
@@ -260,7 +260,7 @@ The command is used like a section or unnumberedSection command, however instead
 Highlight text with a yellow color.
 
 - **Enabled by default:** yes
-- **Required packages:** `xcolor`
+- **Used packages:** `xcolor`
 - **Usage**: `\hl{<text>}`
 
 ## Align columns with custom width
@@ -268,7 +268,7 @@ Highlight text with a yellow color.
 Add right-aligned, centered, and left-aligned table columns with custom widths.
 
 - **Enabled by default:** yes
-- **Required packages:** `array`
+- **Used packages:** `array`
 - **Usage**:
   ```latex
   \begin{tabular}{ L{<width>} C{<width>} R{<width>} }
@@ -287,7 +287,7 @@ Available column types:
 Indent the content of the environment by the length of a given title.
 
 - **Enabled by default:** no
-- **Required packages:** `enumitem`
+- **Used packages:** `enumitem`
 - **Usage**:
   ```latex
   \begin{titled}{<title>}
@@ -315,7 +315,7 @@ lorem ipsum: Lorem ipsum
 Create a new box environment in which you can use the `\restspace` command. Where `\restspace` is replaced with the height of the current page's available vertical space.
 
 - **Enabled by default:** no
-- **Required packages:** `tcolorbox`
+- **Used packages:** `tcolorbox`
 - **Usage**:
   ```latex
   \begin{restofpage}[<options>]
@@ -334,7 +334,7 @@ Create a new box environment in which you can use the `\restspace` command. Wher
 Create a simple gray box with text for a few notes.
 
 - **Enabled by default:** no
-- **Required packages:** `tcolorbox`
+- **Used packages:** `tcolorbox`
 - **Usage**: `\graybox{<text>}`
 
 # Preconfigured Scripts/Tasks
