@@ -249,7 +249,7 @@ This is convenient for small tables of contents because it improves the look. Fo
 
 Add a page break to the table of contents.
 
-- **Enabled by default:** no
+- **Enabled by default:** yes
 - **Used packages:** none
 - **Usage**: `\tocbreak`
 
