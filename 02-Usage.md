@@ -6,6 +6,7 @@
 * [Build the document](#build-the-document)
 * [Document preview](#document-preview)
 * [Hovering and previewing features](#hovering-and-previewing-features)
+* [Archiving (zip) / Sharing document source code](#archiving-zip--sharing-document-source-code)
 * [Change document language](#change-document-language)
 * [Preconfigured commands and environments](#preconfigured-commands-and-environments)
     * [Custom text size](#custom-text-size)
@@ -144,6 +145,16 @@ If the document preview does not update even though no error occurred when creat
 You can hover over some LaTeX expressions to see additional information such as package documentation or citation details. Equations and references can also be directly previewed.
 
 For more information about hovering and previewing features, see: https://github.com/James-Yu/LaTeX-Workshop/wiki/Hover
+
+# Archiving (zip) / Sharing document source code
+
+For effective collaboration on a document, it is recommended to use the Git version control system along with platforms like GitHub. However, if Git/GitHub is not an option, you can share the document as an archive/zip.
+
+To do this, run the `archive` task _(see section [Preconfigured Scripts/Tasks](#preconfigured-scriptstasks))_ to pack all the required document files. You will get a zip file in your document root named `LaTeXDocument.zip` that can be share with collaborators.
+
+> ℹ️ Information
+>
+> The Windows built-in zip feature does not pack all the required files, which may result in corrupted documents. Therefore, it is advisable to use the archiving task included in this template.
 
 # Change document language
 
@@ -344,6 +355,7 @@ There are some pre-configured task in vscode. You can run tasks through Quick Op
 The following vscode tasks are available:
 
 - `clean`: Remove all temporary files
+- `archive`: Pack all relevant document files into a zip archive file
 - `update template`: Pull template changes to your document 
 - `check template updates`: Check if the template contains new changes
 - `install requirements`: Install and configure all required software (Windows only)
