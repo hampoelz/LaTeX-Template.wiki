@@ -396,6 +396,8 @@ Create a simple prominent box with a title and text for alerts.
   \end{alertbox}
   ```
 
+Output of the example:
+
 ![image](https://github.com/hampoelz/LaTeX-Template/assets/28979769/ac2d73bc-2a5c-4c39-aa55-4de26765567a)
 
 ### `alerticonbox` environment
@@ -416,6 +418,9 @@ Create a simple prominent box with an icon, title and text for alerts.
     With an Icon
   \end{alerticonbox}
   ```
+
+Output of the example:
+
 ![image](https://github.com/hampoelz/LaTeX-Template/assets/28979769/256842d5-c856-473b-99d8-c185a3fd2e85)
 
 # Preconfigured Scripts/Tasks
