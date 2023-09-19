@@ -19,6 +19,7 @@
     * [Titled-Environment](#titled-environment)
     * [Box with remaining page size](#box-with-remaining-page-size)
     * [Gray box](#gray-box)
+    * [Alert boxes (Note, Important and Warning)](#alert-boxes-note-important-and-warning)
 * [Preconfigured Scripts/Tasks](#preconfigured-scriptstasks)
 * [Recommended and preconfigured packages](#recommended-and-preconfigured-packages)
     * [Bibliography management](#bibliography-management) _(bibtex)_
@@ -350,6 +351,72 @@ Create a simple gray box with text for a few notes.
 - **Enabled by default:** no
 - **Used packages:** `tcolorbox`
 - **Usage**: `\graybox{<text>}`
+
+## Alert boxes (Note, Important and Warning)
+
+Create a simple prominent box with text for notes, warnings or important alerts.
+
+- **Enabled by default:** yes
+- **Used packages:** `tcolorbox`, `fontawesome`
+- **Usage**:
+  ```latex
+  \begin{<alert box>}[<custom title>]
+    <text>
+  \end{<alert box>}
+  ```
+- **Example**:
+  ```latex
+  \begin{note}
+    Highlights information that users should take into account, even when skimming.
+  \end{note}
+  ```
+
+Available alert boxes: `note`, `important`, `warning`
+
+![image](https://github.com/hampoelz/LaTeX-Template/assets/28979769/4ae6d929-ad88-436d-8f34-381ff2ade0ce)
+
+Custom alert boxes can also be easily created. For this purpose the `alertbox` and `alerticonbox` environments are available:
+
+### `alertbox` environment
+
+Create a simple prominent box with a title and text for alerts.
+
+- **Enabled by default:** yes
+- **Used packages:** `tcolorbox`, `fontawesome`
+- **Usage**:
+  ```latex
+  \begin{alertbox}{<color>}{<title>}
+    <text>
+  \end{alertbox}
+  ```
+- **Example**:
+  ```latex
+  \begin{alertbox}{teal}{Custom Alert Box}
+    ...
+  \end{alertbox}
+  ```
+
+![image](https://github.com/hampoelz/LaTeX-Template/assets/28979769/ac2d73bc-2a5c-4c39-aa55-4de26765567a)
+
+### `alerticonbox` environment
+
+Create a simple prominent box with an icon, title and text for alerts.
+
+- **Enabled by default:** yes
+- **Used packages:** `tcolorbox`, `fontawesome`
+- **Usage**:
+  ```latex
+  \begin{alerticonbox}{<color>}{<font awesome icon>}{<title>}
+    <text>
+  \end{alerticonbox}
+  ```
+- **Example**:
+  ```latex
+  \begin{alerticonbox}{teal}{\faCheck}{Custom Alert Box}
+    With an Icon
+  \end{alerticonbox}
+  ```
+![image](https://github.com/hampoelz/LaTeX-Template/assets/28979769/256842d5-c856-473b-99d8-c185a3fd2e85)
 
 # Preconfigured Scripts/Tasks
 
