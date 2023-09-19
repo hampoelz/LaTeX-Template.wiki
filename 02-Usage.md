@@ -153,8 +153,7 @@ For effective collaboration on a document, it is recommended to use the Git vers
 
 To do this, run the `archive` task _(see section [Preconfigured Scripts/Tasks](#preconfigured-scriptstasks))_ to pack all the required document files. You will get a zip file in your document root named `LaTeXDocument.zip` that can be share with collaborators.
 
-> ℹ️ Information
->
+> [!NOTE]  
 > The Windows built-in zip feature does not pack all the required files, which may result in corrupted documents. Therefore, it is advisable to use the archiving task included in this template.
 
 # Change document language
