@@ -14,7 +14,7 @@
     * [Section title page / Big section](#section-title-page--big-section)
     * [Center title and table of content](#center-title-and-table-of-content)
     * [Page break in table of contents](#page-break-in-table-of-contents)
-    * [Highlight text](#highlight-text)
+    * [Underline, Strikethrough and Highlight text](#underline-strikethrough-and-highlight-text)
     * [Align columns with custom width](#align-columns-with-custom-width)
     * [Titled-Environment](#titled-environment)
     * [Box with remaining page size](#box-with-remaining-page-size)
@@ -266,13 +266,16 @@ Add a page break to the table of contents.
 
 The command is used like a section or unnumberedSection command, however instead of adding a new section, a page break is added to the table of contents. 
 
-## Highlight text
+## Underline, Strikethrough and Highlight text
 
-Highlight text with a yellow color.
+Underline text, Strikethrough text or Highlight text with a yellow color.
 
 - **Enabled by default:** yes
-- **Used packages:** `xcolor`
-- **Usage**: `\hl{<text>}`
+- **Used packages:** `luacolor`, `lua-ul`
+- **Usage**:
+  - **Underline**: `\ul{<text>}`
+  - **Strikethrough**: `\st{<text>}`
+  - **Highlight**: `\hl{<text>}`
 
 ## Align columns with custom width
 
