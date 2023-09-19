@@ -54,7 +54,7 @@ The following examples were created with different templates, however, they are 
 
 * **Using [HTL_Thesis-Template](https://github.com/hampoelz/HTL_Thesis-Template/wiki):**
   - [HTL_Thesis-Template.pdf](https://github.com/hampoelz/HTL_Thesis-Template/releases/download/build/HTL_Thesis-Template.pdf)_, source code: [hampoelz/HTL_Thesis-Template](https://github.com/hampoelz/HTL_Thesis-Template)_
-  - HTL_Diplomarbeit_Dokumentation _(demnächst verfügbar)_
+  - [HTL_Diplomarbeit_Dokumentation.pdf](https://github.com/hampoelz/HTL_Diplomarbeit_Dokumentation/releases/download/build/HTL_Diplomarbeit_Dokumentation.pdf)_, source code: [hampoelz/HTL_Diplomarbeit_Dokumentation](https://github.com/hampoelz/HTL_Diplomarbeit_Dokumentation)_
 
 * **Using [HTL_Labor-Template](https://github.com/hampoelz/HTL_Labor-Template/wiki):**
   - [HTL_Labor-Template.pdf](https://github.com/hampoelz/HTL_Labor-Template/releases/download/build/HTL_Labor-Template.pdf)_, source code: [hampoelz/HTL_Labor-Template/tests/](https://github.com/hampoelz/HTL_Labor-Template/tree/main/tests)_
